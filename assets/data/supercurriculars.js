@@ -275,8 +275,8 @@ DATA.y11 = [
      link:"Kennedy gives you the evidence that outcomes track social assumptions. Lacey gives you the <b>mechanism and the history</b> — how the legal concept of responsibility was built such that this happens. That is the difference between an essay that is indignant and one that is jurisprudential."}},
 
   {t:"Sheffield Philosophy Essay Prize", s:"phil", yr:"Years 10–12", elig:"now", tag:"NEW", tbc:true,
-   when:"Date unconfirmed — verify with Sheffield's Philosophy department", link:"",
-   note:"A rare philosophy prize with a Y10/11 entry point. <em>Could not locate an official current page — treat as unconfirmed.</em>",
+   when:"Last confirmed round: 2024, deadline midnight on Sunday 21 April 2024 — check whether a new round has been posted", link:"https://sheffield.ac.uk/philosophy/essay-competition",
+   note:"A rare philosophy prize with a Year 10/11 entry point. About 1,000 words (max 1,500, bibliography required) on a set question or your own — 2024 questions included 'Should voting be compulsory?'. Top ten each get a £25 voucher and a virtual workshop. <em>The official page still shows 2024, so it may not run every year.</em>",
    reading:{
      m:"Simon Blackburn, <i>Think</i>|The clearest map of the main problems in philosophy for someone choosing what to write about.",
      n:"Philippa Foot, <i>Virtues and Vices</i>|Short essays by the philosopher who invented the trolley problem — including the paper it came from.",
@@ -294,6 +294,9 @@ DATA.y11 = [
   {t:"Minds Underground Economics Essay Competition", s:"econ", yr:"Aimed at Y12, younger students welcome", elig:"now", tag:"NEW", tbc:true,
    when:"2027 questions released November–December 2026 · deadline expected 3 April 2027 (same as 2026)", link:"https://www.mindsunderground.com/economics-competition",
    note:"Free. One question from international, mathematical, behavioural or environmental economics. Sits alongside the Law, Politics and Philosophy versions already listed — all four share the same deadline."},
+  {t:"British Philosophical Association — School Student Prizes", s:"phil", yr:"UK school students over 16 who study philosophy (incl. via Religious Studies or a school philosophy club)", elig:"check", tag:"NEW", tbc:true,
+   when:"2026 round closed 12 noon, 2 March 2026 · expect early March 2027", link:"https://bpa.ac.uk/?p=30193",
+   note:"Not an essay: a statement of <b>no more than 75 words</b> beginning 'Philosophy matters to me because…'. <b>A teacher must submit it</b> — you can't enter yourself. £75 first prize, £50 second and third, plus honourable mentions. You'd need to be 16 by the deadline and count as studying philosophy (GCSE RS may qualify — ask your teacher)."},
 ]},
 
 { month:"May – June 2027", items:[
@@ -653,9 +656,9 @@ DATA.y1213 = [
      s:"Adam Smith, <i>The Theory of Moral Sentiments</i>|Smith's <i>other</i> book, and the one he thought was his best: an account of morality built on sympathy and the 'impartial spectator'. Reading it complicates the cartoon of Smith as the prophet of self-interest.",
      link:"Writing for a free-market institute does not mean reciting one back at it. McCloskey lets you say that Friedman and Piketty are arguing about the wrong variable — which is a genuinely free-market conclusion arrived at by disagreeing with the free-market canon. That is exactly the kind of essay a think tank remembers."}},
 
-  {t:"Trinity College Cambridge — Philosophy Essay Prize", s:"phil", yr:"Y12", elig:"check", tag:"NEW", tbc:true,
-   when:"Not confirmed — likely spring/summer, matching Trinity's other prizes", link:"",
-   note:"<em>Could not confirm an official page — verify directly with Trinity before planning around it.</em>",
+  {t:"Trinity College Cambridge — Philosophy Essay Prize", s:"phil", yr:"Y12", elig:"now", tag:"NEW", tbc:true,
+   when:"Usually closes around the end of May (2025: 12 noon, Friday 30 May) · 2027 details due on Trinity's essay prizes page in February 2027", link:"https://www.trin.cam.ac.uk/undergraduate/essay-prizes/philosophy",
+   note:"Year 12 / Lower 6th. Up to 2,000 words on one of three set questions (2025: majority rule and truth; whether we should dispense with good and evil; whether everything has an explanation). £600 first and £400 second prize, each split between you and your school.",
    reading:{
      m:"Jonathan Wolff, <i>An Introduction to Political Philosophy</i>|Clean exposition of the main disputes.",
      n:"Derek Parfit, <i>Reasons and Persons</i> (Part 3, personal identity)|Wildly influential, genuinely hard — read one part properly and say so.",
@@ -752,8 +755,8 @@ DATA.y1213 = [
      link:"Reading the department's own academic is a genuinely underrated move. It costs nothing and it is immediately obvious to anyone from that department."}},
 
   {t:"Lloyd Davies Philosophy Prize", s:"phil", yr:"Y12", elig:"check", tag:"NEW",
-   when:"No confirmed date — verify directly", link:"",
-   note:"<em>No official current page located.</em> £250 first prize reported, possible £150 second.",
+   when:"No current round — Oriel's page was last updated for the 2016 competition", link:"https://www.oriel.ox.ac.uk/study-us/schools-liaison/lloyd-davies-philosophy-prize",
+   note:"<em>Probably no longer running:</em> the official page still shows the 2016 round, with a 2017 deadline 'to be announced in April 2017'. When it ran: Year 12, up to 2,500 words, £250 first prize and a possible £150 second. Oriel's current Year 12 prize is the Rex Nettleford Essay Prize (listed).",
    reading:{
      m:"Russell, <i>The Problems of Philosophy</i> + Descartes, <i>Meditations on First Philosophy</i>|Russell answering Descartes across 250 years. Read Russell first, then the original he is arguing with. Both utterly canonical.",
      n:"Miranda Fricker, <i>Epistemic Injustice</i>|Coined the idea that you can be wronged <i>specifically as a knower</i> — disbelieved because of who you are, or lacking the concepts to name what is happening to you. Now hugely influential in academic philosophy; nearly unknown at school level.",
