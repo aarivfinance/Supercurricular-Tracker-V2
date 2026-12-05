@@ -53,7 +53,7 @@
  },
  "Centerview Partners": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "BNP Paribas": {
   "via": null,
@@ -77,7 +77,7 @@
  },
  "SMBC": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Houlihan Lokey": {
   "via": null,
@@ -97,7 +97,7 @@
  },
  "Perella Weinberg": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Crédit Agricole CIB": {
   "via": null,
@@ -125,11 +125,11 @@
  },
  "SoFi": {
   "via": "greenhouse:sofi",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Starling Bank": {
   "via": "workable:starling-bank",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Nationwide": {
   "via": null,
@@ -157,7 +157,7 @@
  },
  "Monzo": {
   "via": "greenhouse:monzo",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "IMF": {
   "via": null,
@@ -181,7 +181,7 @@
  },
  "Guggenheim Partners": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Nomura": {
   "via": null,
@@ -189,7 +189,7 @@
  },
  "Kearney": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Roland Berger": {
   "via": null,
@@ -197,7 +197,7 @@
  },
  "Strategy&": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "EY": {
   "via": null,
@@ -217,7 +217,7 @@
  },
  "Forvis Mazars": {
   "via": "greenhouse:forvismazars",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "PwC": {
   "via": null,
@@ -225,15 +225,15 @@
  },
  "L.E.K. Consulting": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "BDO": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Baringa": {
   "via": "greenhouse:baringa",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Capgemini": {
   "via": null,
@@ -241,15 +241,15 @@
  },
  "Grant Thornton": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Oxera": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "RSM UK": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Financial Conduct Authority": {
   "via": null,
@@ -261,11 +261,11 @@
  },
  "Frontier Economics": {
   "via": "lever:frontier",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "FTI Consulting": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Apple": {
   "via": null,
@@ -281,7 +281,7 @@
  },
  "NERA Economic Consulting": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Microsoft": {
   "via": null,
@@ -301,7 +301,7 @@
  },
  "Economic Insight": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Oracle": {
   "via": null,
@@ -321,7 +321,7 @@
  },
  "Anthropic": {
   "via": "greenhouse:anthropic",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Netflix": {
   "via": null,
@@ -329,7 +329,7 @@
  },
  "OpenAI": {
   "via": "ashby:openai",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "xAI": {
   "via": null,
@@ -337,7 +337,7 @@
  },
  "Perplexity": {
   "via": "ashby:perplexity",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Mistral AI": {
   "via": null,
@@ -345,7 +345,7 @@
  },
  "Cohere": {
   "via": "ashby:cohere",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Tesla": {
   "via": null,
@@ -353,7 +353,7 @@
  },
  "Scale AI": {
   "via": "greenhouse:scaleai",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Samsung": {
   "via": null,
@@ -361,11 +361,11 @@
  },
  "Synthesia": {
   "via": "ashby:synthesia",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "ElevenLabs": {
   "via": "ashby:elevenlabs",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Wayve": {
   "via": null,
@@ -401,7 +401,7 @@
  },
  "Hugging Face": {
   "via": "workable:huggingface",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "HP": {
   "via": null,
@@ -445,27 +445,27 @@
  },
  "Databricks": {
   "via": "greenhouse:databricks",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Cloudflare": {
   "via": "greenhouse:cloudflare",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Reddit": {
   "via": "greenhouse:reddit",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Snowflake": {
   "via": "ashby:snowflake",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Discord": {
   "via": "greenhouse:discord",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Palantir": {
   "via": "lever:palantir",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "SAP": {
   "via": null,
@@ -473,11 +473,11 @@
  },
  "Airbnb": {
   "via": "greenhouse:airbnb",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Stripe": {
   "via": "greenhouse:stripe",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Shopify": {
   "via": null,
@@ -493,11 +493,11 @@
  },
  "Spotify": {
   "via": "lever:spotify",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Wise": {
   "via": "greenhouse:wise",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Visa": {
   "via": null,
@@ -513,7 +513,7 @@
  },
  "SpaceX": {
   "via": "greenhouse:spacex",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Klarna": {
   "via": null,
@@ -549,7 +549,7 @@
  },
  "The Economist": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "KKR": {
   "via": null,
@@ -585,11 +585,11 @@
  },
  "General Atlantic": {
   "via": "greenhouse:generalatlantic",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Hg": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Advent International": {
   "via": null,
@@ -601,7 +601,7 @@
  },
  "Capital One": {
   "via": "lever:capital",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Brookfield": {
   "via": null,
@@ -613,11 +613,11 @@
  },
  "Thoma Bravo": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Silver Lake": {
   "via": "ashby:silver",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Bain & Company": {
   "via": null,
@@ -625,11 +625,11 @@
  },
  "Accel": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Sequoia Capital": {
   "via": "ashby:sequoia",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Bain Capital": {
   "via": null,
@@ -637,11 +637,11 @@
  },
  "Atomico": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Y Combinator": {
   "via": "ashby:ycombinator",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Ares Management": {
   "via": null,
@@ -657,7 +657,7 @@
  },
  "ExodusPoint": {
   "via": "greenhouse:exoduspoint",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Millennium": {
   "via": null,
@@ -673,7 +673,7 @@
  },
  "Balderton Capital": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Andreessen Horowitz": {
   "via": null,
@@ -689,15 +689,15 @@
  },
  "Capstone Investment Advisors": {
   "via": "greenhouse:capstoneinvestmentadvisors",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Index Ventures": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Entrepreneur First": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Brevan Howard": {
   "via": null,
@@ -717,7 +717,7 @@
  },
  "Elliott Management": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Jane Street": {
   "via": "greenhouse:janestreet",
@@ -725,7 +725,7 @@
  },
  "Optiver": {
   "via": "greenhouse:optiverus",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "IMC Trading": {
   "via": "greenhouse:imc",
@@ -733,11 +733,11 @@
  },
  "Schonfeld": {
   "via": "greenhouse:schonfeld",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Situational Awareness": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Jump Trading": {
   "via": "greenhouse:jumptrading",
@@ -757,19 +757,19 @@
  },
  "XTX Markets": {
   "via": "greenhouse:xtxmarketstechnologies",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Squarepoint": {
   "via": "greenhouse:squarepointcapital",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Lansdowne Partners": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Qube Research & Technologies": {
   "via": "greenhouse:quberesearchandtechnologies",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "DRW": {
   "via": "greenhouse:drweng",
@@ -781,7 +781,7 @@
  },
  "Flow Traders": {
   "via": "greenhouse:flowtraders",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Winton": {
   "via": "greenhouse:winton",
@@ -789,11 +789,11 @@
  },
  "AQR": {
   "via": "greenhouse:aqr",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "TCI Fund Management": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "D. E. Shaw": {
   "via": null,
@@ -833,7 +833,7 @@
  },
  "Renaissance Technologies": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "AllianceBernstein": {
   "via": null,
@@ -841,7 +841,7 @@
  },
  "Ruffer": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Schroders": {
   "via": null,
@@ -889,7 +889,7 @@
  },
  "SemiAnalysis": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Franklin Templeton": {
   "via": null,
@@ -909,7 +909,7 @@
  },
  "MSCI": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Nasdaq": {
   "via": null,
@@ -921,7 +921,7 @@
  },
  "Coinbase": {
   "via": "greenhouse:coinbase",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "S&P Global": {
   "via": null,
@@ -933,15 +933,15 @@
  },
  "Robinhood": {
   "via": "greenhouse:robinhood",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Fitch Ratings": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Trading 212": {
   "via": "ashby:trading212",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Webull": {
   "via": null,
@@ -953,11 +953,11 @@
  },
  "Pump.fun": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Kraken": {
   "via": "ashby:kraken.com",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Rothschild & Co Redburn": {
   "via": null,
@@ -965,7 +965,7 @@
  },
  "IG Group": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Interactive Brokers": {
   "via": null,
@@ -977,23 +977,23 @@
  },
  "Axiom Trade": {
   "via": "greenhouse:axiom",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Freetrade": {
   "via": "ashby:freetrade",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Cboe": {
   "via": null,
   "checked": "2026-10-02T17:54:14.928Z"
  },
  "Hargreaves Lansdown": {
-  "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "via": "ashby:hargreaves-lansdown",
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Tradeweb": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Clifford Chance": {
   "via": "smartrecruiters:cliffordchance",
@@ -1001,7 +1001,7 @@
  },
  "AJ Bell": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "CME Group": {
   "via": null,
@@ -1025,7 +1025,7 @@
  },
  "Cravath": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Latham & Watkins": {
   "via": null,
@@ -1033,11 +1033,11 @@
  },
  "Kirkland & Ellis": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Paul Weiss": {
   "via": "greenhouse:paulweiss",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Slaughter and May": {
   "via": null,
@@ -1045,31 +1045,31 @@
  },
  "Wachtell Lipton": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Sullivan & Cromwell": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Milbank": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Gibson Dunn": {
   "via": "greenhouse:gibsondunn",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Davis Polk": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Partridge, Muir & Warren": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Goodwin": {
   "via": "greenhouse:goodwin",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Weil": {
   "via": null,
@@ -1077,11 +1077,11 @@
  },
  "Simpson Thacher": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Debevoise": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Macfarlanes": {
   "via": null,
@@ -1089,7 +1089,7 @@
  },
  "Sidley Austin": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "White & Case": {
   "via": null,
@@ -1097,11 +1097,11 @@
  },
  "Covington": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Quinn Emanuel": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Ashurst": {
   "via": null,
@@ -1113,7 +1113,7 @@
  },
  "Cleary Gottlieb": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Travers Smith": {
   "via": null,
@@ -1137,7 +1137,7 @@
  },
  "eToro": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "DLA Piper": {
   "via": null,
@@ -1157,7 +1157,7 @@
  },
  "Bird & Bird": {
   "via": "greenhouse:bird",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Springpod": {
   "via": null,
@@ -1169,11 +1169,11 @@
  },
  "Bright Network": {
   "via": "greenhouse:brightnetwork",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Rare Recruitment": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Simmons & Simmons": {
   "via": null,
@@ -1185,7 +1185,7 @@
  },
  "Amazing Apprenticeships": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Pinsent Masons": {
   "via": null,
@@ -1193,15 +1193,15 @@
  },
  "SEO London": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Social Mobility Foundation": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Eversheds Sutherland": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Sutton Trust": {
   "via": null,
@@ -1209,7 +1209,7 @@
  },
  "Investec": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Stifel": {
   "via": null,
@@ -1217,47 +1217,47 @@
  },
  "Berenberg": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "TSB": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Deutsche Numis": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Tide": {
   "via": "greenhouse:tide",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "OakNorth": {
   "via": "ashby:oaknorth",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Zopa": {
   "via": "lever:zopa",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Cantor Fitzgerald": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Virgin Money": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Peel Hunt": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Panmure Liberum": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Elixirr": {
   "via": "greenhouse:elixirr",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "PA Consulting": {
   "via": null,
@@ -1265,59 +1265,59 @@
  },
  "Credera": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Close Brothers": {
   "via": "ashby:close",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Moorhouse": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Isomorphic Labs": {
   "via": "greenhouse:isomorphiclabs",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "PolyAI": {
   "via": "greenhouse:polyai",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Kroll": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Tractable": {
   "via": "ashby:tractable",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "OC&C Strategy Consultants": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Simon-Kucher": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Darktrace": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Improbable": {
   "via": "ashby:improbable",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Quantexa": {
   "via": "ashby:quantexa",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "PhysicsX": {
   "via": "greenhouse:physicsx",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Deliveroo": {
   "via": "greenhouse:deliveroo",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "GoCardless": {
   "via": "greenhouse:gocardless",
@@ -1325,75 +1325,75 @@
  },
  "Sage": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Cleo": {
   "via": "greenhouse:cleo",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Crowe UK": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Checkout.com": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Figma": {
   "via": "greenhouse:figma",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Ocado Technology": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Monday.com": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Notion": {
   "via": "ashby:notion",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Metro Bank": {
   "via": "greenhouse:metro",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Brex": {
   "via": "greenhouse:brex",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Skyscanner": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Rippling": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Helsing": {
   "via": "greenhouse:helsing",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Faculty AI": {
   "via": "ashby:faculty",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Anduril": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Pantheon": {
   "via": "greenhouse:pantheon",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Bridgepoint": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "ICG": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Plaid": {
   "via": "ashby:plaid",
@@ -1401,67 +1401,67 @@
  },
  "HarbourVest": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Inflexion": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Livingbridge": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Seedcamp": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Northzone": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Creandum": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "LocalGlobe": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Marshmallow": {
   "via": "ashby:marshmallow",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Liontrust": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Vitruvian Partners": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Arrowstreet Capital": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Ninety One": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Newton Europe": {
   "via": "greenhouse:newton",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Columbia Threadneedle": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Coller Capital": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Royal London Asset Management": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Pictet": {
   "via": null,
@@ -1469,39 +1469,39 @@
  },
  "Rathbones": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "HSBC Asset Management": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Quilter": {
   "via": "ashby:quilter",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Wellington (London)": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Akuna Capital": {
   "via": "greenhouse:akunacapital",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Millburn": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "St. James's Place": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "RBC Brewin Dolphin": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Lombard Odier": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Old Mission": {
   "via": null,
@@ -1509,23 +1509,23 @@
  },
  "Ramp": {
   "via": "ashby:ramp",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Virtu Financial": {
   "via": "greenhouse:virtu",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Headlands Technologies": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Shoosmiths": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "TLT": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Janus Henderson": {
   "via": null,
@@ -1533,75 +1533,75 @@
  },
  "Freeths": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Kennedys": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Five Rings": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Dentons": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Jones Day": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Addleshaw Goddard": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Mayer Brown": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Reed Smith": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Akin": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Orrick": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Clyde & Co": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Withers": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Burges Salmon": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Farrer & Co": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Osborne Clarke": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Charles Russell Speechlys": {
   "via": "greenhouse:charles",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Irwin Mitchell": {
   "via": null,
-  "checked": "2026-11-28T07:54:58.990Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "LMR Partners": {
   "via": "greenhouse:lmr",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Alphadyne": {
   "via": null,
@@ -1625,7 +1625,7 @@
  },
  "Pantheon Macroeconomics": {
   "via": "greenhouse:pantheon",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Hudson Bay Capital": {
   "via": null,
@@ -1677,7 +1677,7 @@
  },
  "Pharo Management": {
   "via": "greenhouse:pharomanagement",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Kedalion Capital": {
   "via": null,
@@ -1689,11 +1689,11 @@
  },
  "Arini": {
   "via": "ashby:arini",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Sona Asset Management": {
   "via": "ashby:sona",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "TT International": {
   "via": null,
@@ -1721,7 +1721,7 @@
  },
  "Kite Lake Capital": {
   "via": "ashby:kite",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Cheyne Capital": {
   "via": null,
@@ -1745,7 +1745,7 @@
  },
  "Polar Capital": {
   "via": "ashby:polar",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Brown Shipley": {
   "via": null,
@@ -1753,11 +1753,11 @@
  },
  "Artemis Investment Management": {
   "via": "ashby:artemis",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "StepStone Group": {
   "via": "greenhouse:stepstone",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Stonepeak": {
   "via": null,
@@ -1773,11 +1773,11 @@
  },
  "DC Advisory": {
   "via": null,
-  "checked": "2026-11-27T23:29:26.963Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Kindred Capital": {
   "via": "ashby:kindred",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Molten Ventures": {
   "via": null,
@@ -1793,7 +1793,7 @@
  },
  "Dawn Capital": {
   "via": null,
-  "checked": "2026-11-27T23:29:26.963Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Brit Insurance": {
   "via": null,
@@ -1821,7 +1821,7 @@
  },
  "Cornerstone Research": {
   "via": "greenhouse:cornerstone",
-  "checked": "2026-12-04T22:32:13.374Z"
+  "checked": "2026-12-05T07:54:35.788Z"
  },
  "Massive (Polygon.io)": {
   "via": null,
