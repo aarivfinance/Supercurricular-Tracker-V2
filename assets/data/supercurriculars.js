@@ -707,9 +707,9 @@ DATA.y1213 = [
 
 { month:"September 2028 (Y13 start, and Y12 autumn deadlines)", items:[
 
-  {t:"LSESU Economics Society Essay Competition", s:"econ", yr:"Y12 recommended, open to all", elig:"now",
-   when:"Deadline 1 September", link:"https://lsesueconsoc.org/competitions/",
-   note:"Run by the LSE Students' Union economics society.",
+  {t:"LSESU Economics Society Essay Competition", s:"econ", yr:"Students who have just finished Year 12 or 13 (or are starting university that autumn)", elig:"now",
+   when:"Deadline 1 September, 23:59 (2026 round closed 1 September 2026) · your round: summer after Year 12, i.e. 1 September 2028", link:"https://lsesueconsoc.org/competitions/",
+   note:"Run by the LSE Students' Union Economics Society. One essay on one of five set questions (full list and word limit in their official guide). Certificates signed by the society's president plus Amazon gift cards. AI-written essays are banned and entries are screened.",
    reading:{
      m:"Thomas Piketty, <i>Capital in the Twenty-First Century</i>|Inequality, empirically — a field with deep LSE ties.",
      n:"Anthony Atkinson, <i>Inequality: What Can Be Done?</i>|Piketty's mentor, and far more prescriptive: fifteen concrete policy proposals.",
