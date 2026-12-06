@@ -1755,7 +1755,7 @@ function viewUni(v){
   <div class="gradebox"><b>Your predicted / target grades</b><input id="uGr" value="${esc(S.grades)}" placeholder="e.g. A*A*A" aria-label="Your grades"><span class="muted">Each course shows whether they meet its typical offer.</span></div>
   <h2 class="sec">PPE at a glance</h2>
   <div class="tbl-wrap" style="margin-bottom:30px"><table class="tbl"><thead><tr><th>University</th><th>Course</th><th>Offer</th><th>A-levels</th><th>GCSE</th><th>Test</th><th></th></tr></thead><tbody>
-  ${all.filter(u => u.area === 'ppe').map(u => `<tr><td class="co"><span class="uni-name">${uniLogo(u.uni, u.link)}${esc(u.uni)}</span></td><td>${esc(u.course)}</td><td class="num">${esc(u.offer)}</td><td>${aLevelCell(u)}</td><td class="prog">${esc(u.gcse)}</td><td class="prog">${esc(u.test)}</td><td>${gradeCheck(u.offer)}</td></tr>`).join('')}
+  ${all.filter(u => u.area === 'ppe').map(u => `<tr><td class="co"><span class="uni-name">${uniLogo(u.uni, u.link)}${esc(u.uni)}${u.band === 'safety' ? ' <span class="chip ok">Safety</span>' : ''}</span></td><td>${esc(u.course)}</td><td class="num">${esc(u.offer)}</td><td>${aLevelCell(u)}</td><td class="prog">${esc(u.gcse)}</td><td class="prog">${esc(u.test)}</td><td>${gradeCheck(u.offer)}</td></tr>`).join('')}
   </tbody></table></div>
   <div class="filterbar"><div class="row">${searchbar('uQ', 'Search universities, courses, tests…', unF.q)}</div>
     <div class="row">${Object.entries(AREAS).filter(([k]) => all.some(u => (u.area || 'other') === k)).map(([k, a]) => `<button class="pill" data-a="${k}" style="--c:var(--${a[1]})" aria-pressed="${unF.area === k}"><span class="dot"></span>${a[0]}</button>`).join('')}
@@ -1780,7 +1780,7 @@ function drawUni(){
   b.innerHTML = unis.length ? unis.map(n => `<section class="tl-month"><div class="tl-mhead"><h2 class="uni-name">${uniLogo(n, (list.find(u => u.uni === n) || {}).link, 26)}${esc(n)}</h2><span class="n">${list.filter(u => u.uni === n).length} course${list.filter(u => u.uni === n).length > 1 ? 's' : ''}</span></div>
     <div class="grid">${list.filter(u => u.uni === n).map(u => { const st = S.uni[u.id] || {}; const a = AREAS[u.area] || AREAS.other; return `
     <div class="card bar c-${a[1]}">
-      <div class="meta"><span class="chip subj">${a[0]}</span>${u.ucas ? `<span class="chip soft">UCAS ${esc(u.ucas)}</span>` : ''}${u.years ? `<span class="chip soft">${esc(u.years)} years</span>` : ''}${gradeCheck(u.offer)}${u.mine ? '<span class="chip soft">Added by you</span>' : ''}</div>
+      <div class="meta"><span class="chip subj">${a[0]}</span>${u.ucas ? `<span class="chip soft">UCAS ${esc(u.ucas)}</span>` : ''}${u.years ? `<span class="chip soft">${esc(u.years)} years</span>` : ''}${gradeCheck(u.offer)}${u.band === 'safety' ? '<span class="chip ok">Safety</span>' : ''}${u.mine ? '<span class="chip soft">Added by you</span>' : ''}</div>
       <h3>${esc(u.course)}</h3>
       <div class="offer">${esc(u.offer || '—')}</div>
       <dl class="kv">
