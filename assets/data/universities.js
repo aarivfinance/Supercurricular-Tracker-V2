@@ -142,6 +142,20 @@ window.UNI_DATA = [
     gcse:"English Language 6+ (or Lit 6 + Lang 4), Maths 4+; majority at 7–9", test:"No LNAT", other:"Contextual AAB.",
     stats:"", link:"https://warwick.ac.uk/study/undergraduate/courses/llb-law/" },
 
+  // ---------------- Safeties (PPE) ----------------
+  { id:"bri-ppe", band:"safety", uni:"Bristol", course:"Politics, Philosophy and Economics", area:"ppe", ucas:"VL20", years:3,
+    offer:"AAA", required:"One essay-based subject (Economics, Politics, Philosophy and many others count)", suggested:"Maths not required — there's a first-year economics route for students without it",
+    gcse:"Maths 7+ (advanced numeracy requirement)", test:"None", other:"Contextual ABB. Applications are scored on GCSEs and predicted A-levels.",
+    stats:"", link:"https://www.bristol.ac.uk/study/undergraduate/2027/philosophy/ba-politics-philosophy-and-economics/" },
+  { id:"man-ppe", band:"safety", uni:"Manchester", course:"Politics, Philosophy and Economics", area:"ppe", ucas:"LV25", years:3,
+    offer:"AAA", required:"At least one of Economics, Politics, Philosophy, Maths, History (or similar); two preferred", suggested:"None stated",
+    gcse:"English Language and Maths 6+", test:"None — no interview", other:"Contextual ABB. 4-year option with a placement or year abroad.",
+    stats:"", link:"https://www.manchester.ac.uk/study/undergraduate/courses/2027/00154/ba-politics-philosophy-and-economics/" },
+  { id:"bham-ppe", band:"safety", uni:"Birmingham", course:"Politics, Philosophy and Economics", area:"ppe", ucas:"L0V0", years:3,
+    offer:"AAB", required:"None (General Studies not accepted)", suggested:"None stated",
+    gcse:"Not stated on the course page", test:"None", other:"Contextual ABB, applied automatically.",
+    stats:"", link:"https://www.birmingham.ac.uk/study/undergraduate/subjects/politics-international-relations-and-development-courses/politics-philosophy-and-economics-ba" },
+
   // ---------------- St Andrews ----------------
   { id:"sta-econ", uni:"St Andrews", course:"Economics (MA)", area:"econ", ucas:"L100", years:4,
     offer:"AAA", required:"None — maths ability essential, A-level Maths an advantage", recommended:"Minimum entry ABB",
