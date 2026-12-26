@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T01:30:24.109Z",
+ "updated": "2026-12-26T10:23:03.568Z",
  "items": {
   "y11:cambridge-exploring-law-course": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "30bc793c5f9f",
    "dates": [
     {
@@ -13,37 +13,98 @@
    ],
    "changedOn": "2026-12-17"
   },
+  "y11:oxford-14-16-digital-resources": {
+   "ok": false,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "01a979ad0899",
+   "dates": [],
+   "changedOn": null
+  },
   "y11:amplifyme-finance-accelerator-free-live-simulations": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "eb1ee7be5ba8",
    "dates": [],
    "changedOn": "2026-12-17"
   },
-  "y11:oxford-14-16-digital-resources": {
-   "ok": false,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "01a979ad0899",
-   "dates": [],
-   "changedOn": null
-  },
-  "y11:esu-schools-mace-registration": {
-   "ok": false,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "01a979ad0899",
-   "dates": [],
-   "changedOn": "2026-11-23"
-  },
   "y11:bloomberg-market-concepts-bmc-certificate": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "b5ec1a4878e3",
    "dates": [],
    "changedOn": null
   },
+  "y11:forage-online-job-simulations": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "994605300c25",
+   "dates": [],
+   "changedOn": "2026-12-19"
+  },
+  "y11:esu-schools-mace-registration": {
+   "ok": false,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "01a979ad0899",
+   "dates": [],
+   "changedOn": "2026-11-23"
+  },
+  "y11:kcl-online-law-lecture-series": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "d417533ebb2c",
+   "dates": [],
+   "changedOn": "2026-12-08"
+  },
+  "y11:wharton-global-high-school-investment-competition": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "d06ecaaf30c7",
+   "dates": [
+    {
+     "date": "March 20, 2026",
+     "context": "Teams Advance to the 2026 Wharton Global High School Investment Competition Global Finale March 20, 2026 Wharton Global Youth Program Introduces"
+    },
+    {
+     "date": "September 15, 2026",
+     "context": "r competition information, will be shared with registered teams via SurveyMonkey Apply on September 15, 2026. Unlike other investment competitions,"
+    }
+   ],
+   "changedOn": "2026-10-30"
+  },
+  "y11:lloyds-banking-group-work-experience-online-and-in-person": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "566c55ee54f6",
+   "dates": [],
+   "changedOn": "2026-11-27"
+  },
+  "y11:jli-global-essay-prize-registration-opens": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "1a1380dc8423",
+   "dates": [
+    {
+     "date": "1 June 2026",
+     "context": "nder 19 years old as of the regular submission deadline (31 May, 2026). If you turn 19 on 1 June 2026 or later, you are eligible to compete."
+    }
+   ],
+   "changedOn": "2026-12-22"
+  },
+  "y11:ft-psa-american-politics-group-a-level-essay-competition": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "d5a821f70542",
+   "dates": [
+    {
+     "date": "Feb 1st, 2027",
+     "context": "similar qualifications, i.e., Scottish Highers and International Baccalaureate Deadline : Feb 1st, 2027 Length : 1,500 words overall(+/- 10%) T"
+    }
+   ],
+   "changedOn": "2026-11-11"
+  },
   "y11:oxford-centre-for-advanced-research-ocar-global-essay-prize": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "07158e8af588",
    "dates": [
     {
@@ -73,33 +134,36 @@
    ],
    "changedOn": "2026-12-22"
   },
-  "y11:jli-global-essay-prize-registration-opens": {
+  "y11:cisi-certifications": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "1a1380dc8423",
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "e06a48329fd5",
    "dates": [
     {
-     "date": "1 June 2026",
-     "context": "nder 19 years old as of the regular submission deadline (31 May, 2026). If you turn 19 on 1 June 2026 or later, you are eligible to compete."
+     "date": "Dec 8, 2026",
+     "context": "s Turner Close News & Press The future of financial services in ANZ starts with education Dec 8, 2026, 08:56 by Lora Benson Full story Derbys"
+    },
+    {
+     "date": "Nov 3, 2026",
+     "context": "ustralia and New Zealand, invites new members&#160;and launches the CISI Regulators Forum Nov 3, 2026, 14:31 by Lora Benson Full story One ho"
+    },
+    {
+     "date": "Oct 29, 2026",
+     "context": "difference:&#160;CISI calls on UK financial planners to join Financial Planning Week 2027 Oct 29, 2026, 09:05 by Lora Benson Full story Close"
     }
    ],
-   "changedOn": "2026-12-22"
+   "changedOn": "2026-12-08"
   },
-  "y11:ft-psa-american-politics-group-a-level-essay-competition": {
+  "y11:coursera-courses": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "d5a821f70542",
-   "dates": [
-    {
-     "date": "Feb 1st, 2027",
-     "context": "similar qualifications, i.e., Scottish Highers and International Baccalaureate Deadline : Feb 1st, 2027 Length : 1,500 words overall(+/- 10%) T"
-    }
-   ],
-   "changedOn": "2026-11-11"
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "ba9aff7d3f67",
+   "dates": [],
+   "changedOn": "2026-12-19"
   },
   "y11:lumiere-scholars-essay-award-fall-2026-round": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "490884de251a",
    "dates": [
     {
@@ -129,23 +193,23 @@
    ],
    "changedOn": "2026-12-23"
   },
+  "y11:crest-gold-award-70-hour-research-project": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "d2f79f244542",
+   "dates": [],
+   "changedOn": "2026-12-11"
+  },
   "y11:dukes-plus-essay-competition": {
    "ok": false,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "d631e0c41055",
    "dates": [],
    "changedOn": null
   },
-  "y11:coursera-courses": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "ba9aff7d3f67",
-   "dates": [],
-   "changedOn": "2026-12-19"
-  },
   "y11:harvard-international-economics-essay-contest-hieec": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "eadcbf1c1225",
    "dates": [
     {
@@ -167,64 +231,16 @@
    ],
    "changedOn": "2026-12-10"
   },
-  "y11:forage-online-job-simulations": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "994605300c25",
-   "dates": [],
-   "changedOn": "2026-12-19"
-  },
   "y11:harvard-crimson-global-essay-competition-hcgec-run-by-crimso": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "0a38ba70fd01",
    "dates": [],
    "changedOn": "2026-12-19"
   },
-  "y11:kcl-online-law-lecture-series": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "d417533ebb2c",
-   "dates": [],
-   "changedOn": "2026-12-08"
-  },
-  "y11:lloyds-banking-group-work-experience-online-and-in-person": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "566c55ee54f6",
-   "dates": [],
-   "changedOn": "2026-11-27"
-  },
-  "y11:crest-gold-award-70-hour-research-project": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "d2f79f244542",
-   "dates": [],
-   "changedOn": "2026-12-11"
-  },
-  "y11:cisi-certifications": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "e06a48329fd5",
-   "dates": [
-    {
-     "date": "Dec 8, 2026",
-     "context": "s Turner Close News & Press The future of financial services in ANZ starts with education Dec 8, 2026, 08:56 by Lora Benson Full story Derbys"
-    },
-    {
-     "date": "Nov 3, 2026",
-     "context": "ustralia and New Zealand, invites new members&#160;and launches the CISI Regulators Forum Nov 3, 2026, 14:31 by Lora Benson Full story One ho"
-    },
-    {
-     "date": "Oct 29, 2026",
-     "context": "difference:&#160;CISI calls on UK financial planners to join Financial Planning Week 2027 Oct 29, 2026, 09:05 by Lora Benson Full story Close"
-    }
-   ],
-   "changedOn": "2026-12-08"
-  },
   "y11:peter-cane-legal-reasoning-prize": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "63505a03481c",
    "dates": [
     {
@@ -238,32 +254,9 @@
    ],
    "changedOn": "2026-12-25"
   },
-  "y11:wharton-global-high-school-investment-competition": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "d06ecaaf30c7",
-   "dates": [
-    {
-     "date": "March 20, 2026",
-     "context": "Teams Advance to the 2026 Wharton Global High School Investment Competition Global Finale March 20, 2026 Wharton Global Youth Program Introduces"
-    },
-    {
-     "date": "September 15, 2026",
-     "context": "r competition information, will be shared with registered teams via SurveyMonkey Apply on September 15, 2026. Unlike other investment competitions,"
-    }
-   ],
-   "changedOn": "2026-10-30"
-  },
-  "y11:queen-s-commonwealth-writing-competition-royal-commonwealth-": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "dc10cea73a67",
-   "dates": [],
-   "changedOn": "2026-12-16"
-  },
   "y11:king-s-entrepreneurship-essay-competition-king-s-college-cam": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "b44122ebd022",
    "dates": [
     {
@@ -277,9 +270,44 @@
    ],
    "changedOn": "2026-10-25"
   },
+  "y11:disrupt-it-poster-competition-christ-church-amp-oxford-edge-": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "bd51e07eddac",
+   "dates": [
+    {
+     "date": "10 March 2027",
+     "context": "be invited to attend a celebration day at the Oxford Edge and Christ Church on Wednesday 10 March 2027. On the day, each finalist will give a"
+    },
+    {
+     "date": "5 January 2027",
+     "context": "e. How to take part? Submissions are now open here . Please submit your poster by 9 am on 5 January 2027 . If you have any questions please cont"
+    }
+   ],
+   "changedOn": null
+  },
+  "y11:think-essay-prize-royal-institute-of-philosophy": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "b8277e00574b",
+   "dates": [
+    {
+     "date": "19th April 2027",
+     "context": "ving your submission by email to ThinkEssay@royalinstitutephilosophy.org Deadline: Monday 19th April 2027, Midnight (BST). Rules of Entry & Eligi"
+    }
+   ],
+   "changedOn": "2026-12-25"
+  },
+  "y11:queen-s-commonwealth-writing-competition-royal-commonwealth-": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "dc10cea73a67",
+   "dates": [],
+   "changedOn": "2026-12-16"
+  },
   "y11:minds-underground-law-essay-competition": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "f17cbf15665e",
    "dates": [
     {
@@ -297,33 +325,23 @@
    ],
    "changedOn": "2026-12-08"
   },
-  "y11:think-essay-prize-royal-institute-of-philosophy": {
+  "y11:cambridge-re-think-essay-competition": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "b8277e00574b",
-   "dates": [
-    {
-     "date": "19th April 2027",
-     "context": "ving your submission by email to ThinkEssay@royalinstitutephilosophy.org Deadline: Monday 19th April 2027, Midnight (BST). Rules of Entry & Eligi"
-    }
-   ],
-   "changedOn": "2026-12-25"
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "0cd2f9a058f5",
+   "dates": [],
+   "changedOn": "2026-12-21"
   },
-  "y11:jli-global-essay-prize-deadline": {
+  "y11:big-think-competition-st-edmund-hall-oxford": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "1a1380dc8423",
-   "dates": [
-    {
-     "date": "1 June 2026",
-     "context": "nder 19 years old as of the regular submission deadline (31 May, 2026). If you turn 19 on 1 June 2026 or later, you are eligible to compete."
-    }
-   ],
-   "changedOn": "2026-12-22"
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "ba5ae3492a80",
+   "dates": [],
+   "changedOn": "2026-12-16"
   },
   "y11:minds-underground-economics-essay-competition": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "2431b70d57d9",
    "dates": [
     {
@@ -337,9 +355,21 @@
    ],
    "changedOn": "2026-12-08"
   },
+  "y11:jli-global-essay-prize-deadline": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "1a1380dc8423",
+   "dates": [
+    {
+     "date": "1 June 2026",
+     "context": "nder 19 years old as of the regular submission deadline (31 May, 2026). If you turn 19 on 1 June 2026 or later, you are eligible to compete."
+    }
+   ],
+   "changedOn": "2026-12-22"
+  },
   "y11:young-economist-of-the-year": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "89b13f8ee08b",
    "dates": [
     {
@@ -349,25 +379,9 @@
    ],
    "changedOn": "2026-12-10"
   },
-  "y11:disrupt-it-poster-competition-christ-church-amp-oxford-edge-": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "bd51e07eddac",
-   "dates": [
-    {
-     "date": "10 March 2027",
-     "context": "be invited to attend a celebration day at the Oxford Edge and Christ Church on Wednesday 10 March 2027. On the day, each finalist will give a"
-    },
-    {
-     "date": "5 January 2027",
-     "context": "e. How to take part? Submissions are now open here . Please submit your poster by 9 am on 5 January 2027 . If you have any questions please cont"
-    }
-   ],
-   "changedOn": null
-  },
   "y11:king-s-entrepreneurship-essay-competition-deadline": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "b44122ebd022",
    "dates": [
     {
@@ -381,9 +395,52 @@
    ],
    "changedOn": "2026-10-25"
   },
+  "y11:massolit-video-essay-competition-with-brasenose-college-oxfo": {
+   "ok": false,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "a5bf329c03fb",
+   "dates": [],
+   "changedOn": null
+  },
+  "y11:harvard-political-review-essay-competition-via-algoed": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "eaba314e5722",
+   "dates": [
+    {
+     "date": "January 9, 2027",
+     "context": "REVIEW ESSAY COMPETITION 2027 For Middle and High School Students Priority Registration: January 9, 2027 REGISTER NOW! This competition is for y"
+    },
+    {
+     "date": "March 9, 2027",
+     "context": "ity Deadline Deadline: January 9, 2027 Fees: US$55 per student Regular Deadline Deadline: March 9, 2027 Fees: US$75 per student Late Deadline D"
+    },
+    {
+     "date": "April 9, 2027",
+     "context": "Regular Deadline Deadline: March 9, 2027 Fees: US$75 per student Late Deadline Deadline: April 9, 2027 Fees: US$105 per student REGISTER NOW!"
+    }
+   ],
+   "changedOn": "2026-12-24"
+  },
+  "y11:orwell-youth-prize-the-orwell-foundation": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "1ccbfa86ec40",
+   "dates": [
+    {
+     "date": "3rd March 2027",
+     "context": "by our experienced volunteer readers and everyone who enters by our feedback deadline of 3rd March 2027 is offered personalised feedback , with"
+    },
+    {
+     "date": "28th April 2027",
+     "context": "ck , with helpful tips to help make your entry the best it can be . The final deadline is 28th April 2027 . Winners and runners up are announced"
+    }
+   ],
+   "changedOn": "2026-12-03"
+  },
   "y11:fcdo-next-generation-economics-competition": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "31d16dd78d68",
    "dates": [
     {
@@ -413,76 +470,16 @@
    ],
    "changedOn": null
   },
-  "y11:harvard-political-review-essay-competition-via-algoed": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "eaba314e5722",
-   "dates": [
-    {
-     "date": "January 9, 2027",
-     "context": "REVIEW ESSAY COMPETITION 2027 For Middle and High School Students Priority Registration: January 9, 2027 REGISTER NOW! This competition is for y"
-    },
-    {
-     "date": "March 9, 2027",
-     "context": "ity Deadline Deadline: January 9, 2027 Fees: US$55 per student Regular Deadline Deadline: March 9, 2027 Fees: US$75 per student Late Deadline D"
-    },
-    {
-     "date": "April 9, 2027",
-     "context": "Regular Deadline Deadline: March 9, 2027 Fees: US$75 per student Late Deadline Deadline: April 9, 2027 Fees: US$105 per student REGISTER NOW!"
-    }
-   ],
-   "changedOn": "2026-12-24"
-  },
-  "y11:massolit-video-essay-competition-with-brasenose-college-oxfo": {
-   "ok": false,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "a5bf329c03fb",
-   "dates": [],
-   "changedOn": null
-  },
-  "y11:amplifyme-accreditation": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "619d49c02c70",
-   "dates": [],
-   "changedOn": "2026-12-17"
-  },
-  "y11:big-think-competition-st-edmund-hall-oxford": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "ba5ae3492a80",
-   "dates": [],
-   "changedOn": "2026-12-16"
-  },
-  "y11:cambridge-re-think-essay-competition": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "0cd2f9a058f5",
-   "dates": [],
-   "changedOn": "2026-12-21"
-  },
   "y1213:apply-cambridge-year-12": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "3d8c2d181f17",
    "dates": [],
    "changedOn": "2026-12-04"
   },
-  "y11:fsla-essay-competition": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "5abed704fcae",
-   "dates": [
-    {
-     "date": "20 March 2026",
-     "context": "Essays should be no longer than 1,500 words, and the deadline for entries is midnight on 20 March 2026. Prizes The Chris Stallard Memorial (Fi"
-    }
-   ],
-   "changedOn": "2026-12-25"
-  },
   "y1213:wharton-global-high-school-investment-competition": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "d06ecaaf30c7",
    "dates": [
     {
@@ -496,9 +493,44 @@
    ],
    "changedOn": "2026-10-30"
   },
+  "y1213:social-mobility-foundation-aspiring-professionals-programme": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "75c49133fbc2",
+   "dates": [],
+   "changedOn": "2026-12-16"
+  },
+  "y11:british-philosophical-association-school-student-prizes": {
+   "ok": false,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "68ba88f67e25",
+   "dates": [
+    {
+     "date": "30th October 2026",
+     "context": "job advert The BPA invites applicants for the following, part-time post. Deadline: Friday 30th October 2026. BPA &#8211; Social Media post 2026 Rea"
+    },
+    {
+     "date": "May 9th 2025",
+     "context": "post. Deadline: Friday 30th October 2026. BPA &#8211; Social Media post 2026 Read article May 9th 2025 Resources for Early Career Philosophers"
+    }
+   ],
+   "changedOn": null
+  },
+  "y11:fsla-essay-competition": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "5abed704fcae",
+   "dates": [
+    {
+     "date": "20 March 2026",
+     "context": "Essays should be no longer than 1,500 words, and the deadline for entries is midnight on 20 March 2026. Prizes The Chris Stallard Memorial (Fi"
+    }
+   ],
+   "changedOn": "2026-12-25"
+  },
   "y1213:balliol-college-outreach-taster-days-ps-workshops": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "417a6e1f42d4",
    "dates": [
     {
@@ -528,48 +560,9 @@
    ],
    "changedOn": "2026-12-16"
   },
-  "y1213:social-mobility-foundation-aspiring-professionals-programme": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "75c49133fbc2",
-   "dates": [],
-   "changedOn": "2026-12-16"
-  },
-  "y11:british-philosophical-association-school-student-prizes": {
-   "ok": false,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "68ba88f67e25",
-   "dates": [
-    {
-     "date": "30th October 2026",
-     "context": "job advert The BPA invites applicants for the following, part-time post. Deadline: Friday 30th October 2026. BPA &#8211; Social Media post 2026 Rea"
-    },
-    {
-     "date": "May 9th 2025",
-     "context": "post. Deadline: Friday 30th October 2026. BPA &#8211; Social Media post 2026 Read article May 9th 2025 Resources for Early Career Philosophers"
-    }
-   ],
-   "changedOn": null
-  },
-  "y11:orwell-youth-prize-the-orwell-foundation": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "1ccbfa86ec40",
-   "dates": [
-    {
-     "date": "3rd March 2027",
-     "context": "by our experienced volunteer readers and everyone who enters by our feedback deadline of 3rd March 2027 is offered personalised feedback , with"
-    },
-    {
-     "date": "28th April 2027",
-     "context": "ck , with helpful tips to help make your entry the best it can be . The final deadline is 28th April 2027 . Winners and runners up are announced"
-    }
-   ],
-   "changedOn": "2026-12-03"
-  },
   "y1213:harvard-undergraduate-moot-court-legal-essay-contest": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "f0e465be2b83",
    "dates": [
     {
@@ -579,9 +572,32 @@
    ],
    "changedOn": "2026-12-21"
   },
+  "y1213:peter-cane-legal-reasoning-prize": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "63505a03481c",
+   "dates": [
+    {
+     "date": "30th November 2026",
+     "context": "ttending a school in the United Kingdom. Peter Cane Prize 2027 Submissions open on Monday 30th November 2026, at 12:00 (GMT). The problem for 2027 i"
+    },
+    {
+     "date": "31st January 2027",
+     "context": "00 (GMT). The problem for 2027 is published below. The deadline for submissions is Sunday 31st January 2027, closing at 23:59 (GMT) , with the Priz"
+    }
+   ],
+   "changedOn": "2026-12-25"
+  },
+  "y1213:iea-budget-challenge-with-the-vinson-centre": {
+   "ok": false,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "01a979ad0899",
+   "dates": [],
+   "changedOn": "2026-12-08"
+  },
   "y1213:harvard-political-review-global-policy-case-competition-via-": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "3161ab810a31",
    "dates": [
     {
@@ -607,23 +623,16 @@
    ],
    "changedOn": "2026-12-25"
   },
-  "y1213:iea-budget-challenge-with-the-vinson-centre": {
-   "ok": false,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "01a979ad0899",
-   "dates": [],
-   "changedOn": "2026-12-08"
-  },
   "y1213:oxford-ppe-supercurricular-hub": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "02936afbefaa",
    "dates": [],
    "changedOn": null
   },
   "y1213:oxford-uniq-summer-schools": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "d0d109daf796",
    "dates": [
     {
@@ -633,25 +642,21 @@
    ],
    "changedOn": "2026-12-16"
   },
-  "y1213:peter-cane-legal-reasoning-prize": {
+  "y1213:sutton-trust-y12-social-sciences-law": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "63505a03481c",
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "9f678ceb6391",
    "dates": [
     {
-     "date": "30th November 2026",
-     "context": "ttending a school in the United Kingdom. Peter Cane Prize 2027 Submissions open on Monday 30th November 2026, at 12:00 (GMT). The problem for 2027 i"
-    },
-    {
-     "date": "31st January 2027",
-     "context": "00 (GMT). The problem for 2027 is published below. The deadline for submissions is Sunday 31st January 2027, closing at 23:59 (GMT) , with the Priz"
+     "date": "27 July 2027",
+     "context": "e common ground lead... Learn more Psychology Location: University of Warwick Start Date: 27 July 2027 End Date: 30 July 2027 Learn more Socia"
     }
    ],
-   "changedOn": "2026-12-25"
+   "changedOn": "2026-12-18"
   },
   "y1213:sutton-trust-warwick-ppe-stream": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "de9ad40ebed5",
    "dates": [
     {
@@ -665,9 +670,29 @@
    ],
    "changedOn": "2026-12-17"
   },
+  "y1213:minds-underground-politics-essay-competition": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "2dc537188837",
+   "dates": [
+    {
+     "date": "3 April 2027",
+     "context": "as model essays. Politics Essay Competition Submit your essay · £10 £10 entry · Deadline 3 April 2027, 11pm UK time · Competition guidelines"
+    },
+    {
+     "date": "3 APRIL 2027",
+     "context": "0 voucher for the winner, published essay; results by email in spring NOW LIVE · DEADLINE 3 APRIL 2027 2027 Politics Essay Competition questio"
+    },
+    {
+     "date": "26 November 2026",
+     "context": "Essays must be submitted by 11pm UK time on 3 April 2027. The questions were released on 26 November 2026. Who can enter the Politics Essay Compe"
+    }
+   ],
+   "changedOn": "2026-12-09"
+  },
   "y1213:minds-underground-philosophy-essay-competition": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "63d5d2b53a25",
    "dates": [
     {
@@ -689,36 +714,23 @@
    ],
    "changedOn": "2026-12-08"
   },
-  "y1213:minds-underground-politics-essay-competition": {
+  "y1213:worcester-college-outreach": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "2dc537188837",
-   "dates": [
-    {
-     "date": "3 April 2027",
-     "context": "as model essays. Politics Essay Competition Submit your essay · £10 £10 entry · Deadline 3 April 2027, 11pm UK time · Competition guidelines"
-    },
-    {
-     "date": "3 APRIL 2027",
-     "context": "0 voucher for the winner, published essay; results by email in spring NOW LIVE · DEADLINE 3 APRIL 2027 2027 Politics Essay Competition questio"
-    },
-    {
-     "date": "26 November 2026",
-     "context": "Essays must be submitted by 11pm UK time on 3 April 2027. The questions were released on 26 November 2026. Who can enter the Politics Essay Compe"
-    }
-   ],
-   "changedOn": "2026-12-09"
-  },
-  "y1213:oriel-college-oxford-ppe-study-day": {
-   "ok": false,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "01a979ad0899",
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "1699f77b7eae",
    "dates": [],
-   "changedOn": null
+   "changedOn": "2026-12-17"
+  },
+  "y1213:the-ethics-cup-university-of-st-andrews": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "dd7eaf25f359",
+   "dates": [],
+   "changedOn": "2026-12-26"
   },
   "y1213:robert-walker-prize-for-essays-in-law-trinity-cambridge": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "2e7b8f159c06",
    "dates": [
     {
@@ -728,42 +740,46 @@
    ],
    "changedOn": "2026-12-23"
   },
-  "y1213:worcester-college-outreach": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "1699f77b7eae",
+  "y1213:oriel-college-oxford-ppe-study-day": {
+   "ok": false,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "01a979ad0899",
    "dates": [],
-   "changedOn": "2026-12-17"
+   "changedOn": null
+  },
+  "y1213:rex-nettleford-essay-prize-oriel-college-oxford": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "57973af1ee2b",
+   "dates": [
+    {
+     "date": "22 February 2027",
+     "context": "incomplete entry forms may not be considered. Essays must be received by 12pm on Monday, 22 February 2027. Prizes will be awarded to the winners"
+    },
+    {
+     "date": "20 May 2027",
+     "context": "nded entrants at Oriel College on the occasion of the Rex Nettleford Lecture on Thursday, 20 May 2027. Download the entry form Questions for"
+    }
+   ],
+   "changedOn": "2026-12-07"
   },
   "y1213:iea-monetary-policy-essay-prize-sixth-form": {
    "ok": false,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "01a979ad0899",
    "dates": [],
    "changedOn": "2026-12-08"
   },
   "y1213:iea-dorian-fisher-memorial-prize": {
    "ok": false,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "01a979ad0899",
    "dates": [],
    "changedOn": "2026-12-08"
   },
-  "y1213:sutton-trust-y12-social-sciences-law": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "9f678ceb6391",
-   "dates": [
-    {
-     "date": "27 July 2027",
-     "context": "e common ground lead... Learn more Psychology Location: University of Warwick Start Date: 27 July 2027 End Date: 30 July 2027 Learn more Socia"
-    }
-   ],
-   "changedOn": "2026-12-18"
-  },
   "y1213:king-s-entrepreneurship-essay-competition-king-s-cambridge": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "b44122ebd022",
    "dates": [
     {
@@ -779,7 +795,7 @@
   },
   "y1213:cambridge-open-days": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "958e132e54bb",
    "dates": [
     {
@@ -797,23 +813,9 @@
    ],
    "changedOn": "2026-12-04"
   },
-  "y1213:marshall-society-economics-essay-competition": {
-   "ok": false,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "error": "fetch failed",
-   "dates": [],
-   "changedOn": null
-  },
-  "y1213:the-ethics-cup-university-of-st-andrews": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "dd7eaf25f359",
-   "dates": [],
-   "changedOn": "2026-12-26"
-  },
   "y1213:r-a-butler-prize-for-politics-and-international-studies-trin": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "fee5bf4a15a8",
    "dates": [
     {
@@ -823,23 +825,44 @@
    ],
    "changedOn": "2026-12-23"
   },
+  "y1213:marshall-society-economics-essay-competition": {
+   "ok": false,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "error": "fetch failed",
+   "dates": [],
+   "changedOn": null
+  },
+  "y1213:cambridge-re-think-essay-competition": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "0cd2f9a058f5",
+   "dates": [],
+   "changedOn": "2026-12-21"
+  },
   "y1213:lsesu-economics-society-essay-competition": {
    "ok": false,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "01a979ad0899",
    "dates": [],
    "changedOn": null
   },
+  "y1213:explaw-oxford": {
+   "ok": false,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "a774ef33d9b3",
+   "dates": [],
+   "changedOn": "2026-12-04"
+  },
   "y1213:csep-economics-finance-essay-competition": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "871a1e34964a",
    "dates": [],
    "changedOn": "2026-12-17"
   },
   "y1213:sidgwick-prize-cambridge": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "4bcd3ef84ffd",
    "dates": [
     {
@@ -857,16 +880,47 @@
    ],
    "changedOn": "2026-11-30"
   },
-  "y1213:john-locke-institute-ppe-summer-school": {
+  "y1213:caius-explore-gonville-amp-caius-college-cambridge": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "20daf30f94e3",
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "2f12e0ca9c2b",
+   "dates": [
+    {
+     "date": "26th July 2026",
+     "context": "me up with! You can enter for as many subjects as you like and entries will be open until 26th July 2026 . We will pick our favourite entries an"
+    }
+   ],
+   "changedOn": "2026-12-25"
+  },
+  "y1213:regent-s-park-college-oxford-online-ppe-masterclass": {
+   "ok": false,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "5cf8ba90d130",
    "dates": [],
-   "changedOn": "2026-12-22"
+   "changedOn": "2026-12-26"
+  },
+  "y1213:caius-explore": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "2f12e0ca9c2b",
+   "dates": [
+    {
+     "date": "26th July 2026",
+     "context": "me up with! You can enter for as many subjects as you like and entries will be open until 26th July 2026 . We will pick our favourite entries an"
+    }
+   ],
+   "changedOn": "2026-12-25"
+  },
+  "y1213:trinity-college-cambridge-philosophy-essay-prize": {
+   "ok": false,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "01a979ad0899",
+   "dates": [],
+   "changedOn": null
   },
   "y1213:ucl-expand": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "95206bd6cc6f",
    "dates": [
     {
@@ -880,9 +934,30 @@
    ],
    "changedOn": "2026-12-04"
   },
+  "y1213:lse-international-history-edi-essay-competition": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "ad37f242975b",
+   "dates": [],
+   "changedOn": "2026-12-16"
+  },
+  "y11:harvard-international-review-hir-academic-writing-contest": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "2a2242dbceee",
+   "dates": [],
+   "changedOn": null
+  },
+  "y1213:john-locke-institute-ppe-summer-school": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "20daf30f94e3",
+   "dates": [],
+   "changedOn": "2026-12-22"
+  },
   "y1213:cambridge-subject-masterclasses-applicant-webinars-exploring": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "49692d1eafc1",
    "dates": [
     {
@@ -912,35 +987,9 @@
    ],
    "changedOn": "2026-12-04"
   },
-  "y1213:future-thought-leaders-essay-competition": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "917989ebc3be",
-   "dates": [
-    {
-     "date": "15 February 2027",
-     "context": "2 . To enter, please submit an original 1,500 word essay on one of the questions below by 15 February 2027 . Shortlisted students and their parent"
-    }
-   ],
-   "changedOn": "2026-10-18"
-  },
-  "y1213:trinity-college-cambridge-philosophy-essay-prize": {
-   "ok": false,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "01a979ad0899",
-   "dates": [],
-   "changedOn": null
-  },
-  "y11:warwick-future-economist-essay-competition": {
-   "ok": false,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "fce6b1e593e3",
-   "dates": [],
-   "changedOn": "2026-12-14"
-  },
   "y1213:christ-s-college-cambridge-summer-school": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "1e3d63a3ebf5",
    "dates": [
     {
@@ -950,91 +999,42 @@
    ],
    "changedOn": "2026-11-17"
   },
-  "y1213:rex-nettleford-essay-prize-oriel-college-oxford": {
+  "y1213:future-thought-leaders-essay-competition": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "57973af1ee2b",
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "917989ebc3be",
    "dates": [
     {
-     "date": "22 February 2027",
-     "context": "incomplete entry forms may not be considered. Essays must be received by 12pm on Monday, 22 February 2027. Prizes will be awarded to the winners"
-    },
-    {
-     "date": "20 May 2027",
-     "context": "nded entrants at Oriel College on the occasion of the Rex Nettleford Lecture on Thursday, 20 May 2027. Download the entry form Questions for"
+     "date": "15 February 2027",
+     "context": "2 . To enter, please submit an original 1,500 word essay on one of the questions below by 15 February 2027 . Shortlisted students and their parent"
     }
    ],
-   "changedOn": "2026-12-07"
-  },
-  "y11:economics-world-cup": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "96b6c7028ab3",
-   "dates": [],
-   "changedOn": "2026-12-02"
+   "changedOn": "2026-10-18"
   },
   "y1213:immerse-education-ppe-summer-programme": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "4b8dc0f25fd3",
    "dates": [],
    "changedOn": "2026-12-21"
   },
-  "y1213:explaw-oxford": {
+  "y11:warwick-future-economist-essay-competition": {
    "ok": false,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "a774ef33d9b3",
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "fce6b1e593e3",
    "dates": [],
-   "changedOn": "2026-12-04"
-  },
-  "y1213:regent-s-park-college-oxford-online-ppe-masterclass": {
-   "ok": false,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "7cdad78174c0",
-   "dates": [],
-   "changedOn": "2026-12-26"
-  },
-  "y1213:caius-explore-gonville-amp-caius-college-cambridge": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "2f12e0ca9c2b",
-   "dates": [
-    {
-     "date": "26th July 2026",
-     "context": "me up with! You can enter for as many subjects as you like and entries will be open until 26th July 2026 . We will pick our favourite entries an"
-    }
-   ],
-   "changedOn": "2026-12-25"
-  },
-  "y1213:caius-explore": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "2f12e0ca9c2b",
-   "dates": [
-    {
-     "date": "26th July 2026",
-     "context": "me up with! You can enter for as many subjects as you like and entries will be open until 26th July 2026 . We will pick our favourite entries an"
-    }
-   ],
-   "changedOn": "2026-12-25"
-  },
-  "y11:harvard-undergraduate-law-review-high-school-essay-contest": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "dfae492ec216",
-   "dates": [],
-   "changedOn": "2026-12-23"
+   "changedOn": "2026-12-14"
   },
   "y11:sheffield-philosophy-essay-prize": {
    "ok": false,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "48dd8d861736",
    "dates": [],
    "changedOn": null
   },
   "y1213:immerse-education-essay-competition": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "82044926905c",
    "dates": [
     {
@@ -1064,51 +1064,51 @@
    ],
    "changedOn": "2026-12-24"
   },
+  "y11:amplifyme-accreditation": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "619d49c02c70",
+   "dates": [],
+   "changedOn": "2026-12-17"
+  },
+  "y11:harvard-undergraduate-law-review-high-school-essay-contest": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "dfae492ec216",
+   "dates": [],
+   "changedOn": "2026-12-23"
+  },
   "y11:gerald-o-connell-essay-competition-in-economics-fitzwilliam-": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "abe00e50d479",
    "dates": [],
    "changedOn": "2026-12-14"
   },
   "y1213:warwick-future-economist-essay-competition": {
    "ok": false,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "fce6b1e593e3",
    "dates": [],
    "changedOn": "2026-12-14"
   },
-  "y1213:cambridge-re-think-essay-competition": {
+  "y11:economics-world-cup": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "0cd2f9a058f5",
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "96b6c7028ab3",
    "dates": [],
-   "changedOn": "2026-12-21"
+   "changedOn": "2026-12-02"
   },
   "y1213:ucl-masterclasses": {
    "ok": false,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "a7555b7b91e3",
    "dates": [],
    "changedOn": "2026-12-24"
   },
-  "y1213:lse-international-history-edi-essay-competition": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "ad37f242975b",
-   "dates": [],
-   "changedOn": "2026-12-16"
-  },
-  "y1213:oxford-summer-courses-ppe": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "bde9eea42586",
-   "dates": [],
-   "changedOn": "2026-12-16"
-  },
   "y1213:girton-college-humanities-writing-competition-cambridge": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "75f292780091",
    "dates": [
     {
@@ -1118,53 +1118,44 @@
    ],
    "changedOn": "2026-12-10"
   },
+  "y1213:gerald-o-connell-essay-competition-in-economics-fitzwilliam-": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "abe00e50d479",
+   "dates": [],
+   "changedOn": "2026-12-14"
+  },
+  "y1213:oxford-summer-courses-ppe": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "bde9eea42586",
+   "dates": [],
+   "changedOn": "2026-12-16"
+  },
   "y1213:debate-chamber-ppe-summer-school": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "222be2777279",
    "dates": [],
    "changedOn": "2026-11-05"
   },
   "y1213:oxbridge-summer-scholars-law-ppe-amp-global-issues": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "3edb0c17fa42",
    "dates": [],
    "changedOn": "2026-12-18"
   },
   "y11:bar-mock-trial-competition-young-citizens": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "34f5b6335f0b",
    "dates": [],
    "changedOn": null
   },
-  "y1213:gerald-o-connell-essay-competition-in-economics-fitzwilliam-": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "abe00e50d479",
-   "dates": [],
-   "changedOn": "2026-12-14"
-  },
-  "y1213:lse-pathways-to-law": {
-   "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "hash": "0dd0010d15c5",
-   "dates": [
-    {
-     "date": "1 September 2026",
-     "context": "are currently closed. Applications for the 2026-28 programme opened at midday on Tuesday 1 September 2026. The deadline was 11.59pm on Monday 19"
-    },
-    {
-     "date": "19 October 2026",
-     "context": "rogramme opened at midday on Tuesday 1 September 2026. The deadline was 11.59pm on Monday 19 October 2026. Please note, we&#x27;re unable to acce"
-    }
-   ],
-   "changedOn": "2026-12-16"
-  },
   "y1213:northeastern-university-london-ai-futures-challenge": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "f9d55328af6b",
    "dates": [
     {
@@ -1180,7 +1171,7 @@
   },
   "y1213:armstrong-arts-amp-humanities-essay-competition-magdalene-co": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "4ecf8ea7cf04",
    "dates": [
     {
@@ -1192,32 +1183,40 @@
   },
   "y1213:lloyd-davies-philosophy-prize": {
    "ok": false,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "c67e40c67dc6",
    "dates": [],
    "changedOn": null
   },
   "y11:british-economics-olympiad-beo": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "e00940748efe",
    "dates": [],
    "changedOn": "2026-12-18"
   },
+  "y1213:lse-pathways-to-law": {
+   "ok": true,
+   "checked": "2026-12-26T10:23:03.568Z",
+   "hash": "0dd0010d15c5",
+   "dates": [
+    {
+     "date": "1 September 2026",
+     "context": "are currently closed. Applications for the 2026-28 programme opened at midday on Tuesday 1 September 2026. The deadline was 11.59pm on Monday 19"
+    },
+    {
+     "date": "19 October 2026",
+     "context": "rogramme opened at midday on Tuesday 1 September 2026. The deadline was 11.59pm on Monday 19 October 2026. Please note, we&#x27;re unable to acce"
+    }
+   ],
+   "changedOn": "2026-12-16"
+  },
   "y1213:lse-explore-subject-masterclasses": {
    "ok": true,
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "hash": "0a31d6368074",
    "dates": [],
    "changedOn": "2026-12-18"
-  },
-  "y11:harvard-international-review-hir-academic-writing-contest": {
-   "ok": false,
-   "checked": "2026-12-26T01:30:24.109Z",
-   "error": "The operation was aborted due to timeout",
-   "hash": "2a2242dbceee",
-   "dates": [],
-   "changedOn": null
   }
  },
  "discovered": [
@@ -1644,63 +1643,63 @@
   },
   "https://www.trin.cam.ac.uk/undergraduate/essay-prizes/": {
    "hash": "57f8c7aebfef",
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "changedOn": "2026-12-23"
   },
   "https://www.fitz.cam.ac.uk/fitzwilliam-college-essay-competitions-2026": {
    "hash": "010fba398c33",
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "changedOn": "2026-12-14"
   },
   "https://www.fitz.cam.ac.uk/event/fitzwilliam-college-competitions-2026": {
    "hash": "5655fd6d57ab",
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "changedOn": null
   },
   "https://www.magd.cam.ac.uk/undergraduate/access-and-outreach/essay-competition": {
    "hash": "1d2593f9f209",
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "changedOn": null
   },
   "https://girton.cam.ac.uk/humanities-writing-competition": {
    "hash": "6935dc77f0ce",
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "changedOn": "2026-12-09"
   },
   "https://www.queens.cam.ac.uk/applying-here/access-and-outreach/competitions/": {
    "hash": "4c37e61ad846",
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "changedOn": "2026-12-25"
   },
   "https://www.polis.cam.ac.uk/about-us/ra-butler-prize": {
    "hash": "ae33e2f644d6",
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "changedOn": null
   },
   "https://www.st-hughs.ox.ac.uk/schools-and-outreach/essay-competitions/": {
    "hash": "d6bc70fc28e0",
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "changedOn": "2026-12-03"
   },
   "https://www.oriel.ox.ac.uk/study-with-us/outreach-and-schools-liaison/what-we-do/events-and-prizes/rex-nettleford-prize-for-year-12-students/": {
    "hash": "745dfd71d12a",
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "changedOn": "2026-12-07"
   },
   "https://www.seh.ox.ac.uk/study/outreach/events-and-competitions": {
    "hash": "310c72cd3354",
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "changedOn": null
   },
   "https://www.ccc.ox.ac.uk/peter-cane-legal-reasoning-prize": {
    "hash": "57451500a663",
-   "checked": "2026-12-26T01:30:24.109Z",
+   "checked": "2026-12-26T10:23:03.568Z",
    "changedOn": "2026-12-25"
   }
  },
  "lectures": {
-  "updated": "2026-12-26T01:33:02.310Z",
-  "took": 2.1,
+  "updated": "2026-12-26T10:25:17.222Z",
+  "took": 1.9,
   "items": [
    {
     "id": "resolution-foundation-prices-productivity-and-population-change-2027-01-05",
@@ -2816,7 +2815,7 @@
     "ok": true,
     "found": 7,
     "note": "browser, auto, 7 links, 0 pages opened",
-    "secs": 13
+    "secs": 12
    },
    {
     "name": "LSE public events",
@@ -2824,7 +2823,7 @@
     "ok": true,
     "found": 52,
     "note": "browser, auto, 71 links, 47 pages opened",
-    "secs": 91
+    "secs": 78
    },
    {
     "name": "Gresham College",
@@ -2832,7 +2831,7 @@
     "ok": true,
     "found": 20,
     "note": "browser, pattern, 20 links, 0 pages opened",
-    "secs": 9
+    "secs": 11
    },
    {
     "name": "Institute for Fiscal Studies",
@@ -2854,7 +2853,7 @@
     "ok": true,
     "found": 3,
     "note": "browser, pattern, 25 links, 0 pages opened",
-    "secs": 5
+    "secs": 4
    },
    {
     "name": "The British Academy",
@@ -2883,7 +2882,7 @@
   ]
  },
  "hackathons": {
-  "updated": "2026-12-26T01:33:20.068Z",
+  "updated": "2026-12-26T10:25:34.498Z",
   "items": [
    {
     "id": "devpost-code-for-humanity",
@@ -2962,6 +2961,25 @@
     "org": "Shail & Sharaf"
    },
    {
+    "id": "devpost-silicon-valley-buildathon",
+    "title": "Silicon Valley Buildathon",
+    "link": "https://silicon-valley-buildathon.devpost.com/",
+    "source": "Devpost",
+    "start": "2026-11-08",
+    "end": "2026-12-28",
+    "format": "Online",
+    "place": "Online",
+    "highSchool": false,
+    "ai": false,
+    "themes": [
+     "Open Ended",
+     "Beginner Friendly",
+     "Low/No Code"
+    ],
+    "prize": "$500",
+    "org": "Silicon Hacks Team"
+   },
+   {
     "id": "devpost-open-agentic-web-challenge",
     "title": "Open Agentic Web Challenge",
     "link": "https://cognizant-agenticweb.devpost.com/",
@@ -2981,6 +2999,25 @@
     "org": "Cognizant"
    },
    {
+    "id": "devpost-unihacks",
+    "title": "unihacks",
+    "link": "https://unihacks-youth.devpost.com/",
+    "source": "Devpost",
+    "start": "2026-11-15",
+    "end": "2027-01-25",
+    "format": "Online",
+    "place": "Online",
+    "highSchool": false,
+    "ai": false,
+    "themes": [
+     "Beginner Friendly",
+     "Education",
+     "Social Good"
+    ],
+    "prize": "$0",
+    "org": "VidOpt LLC"
+   },
+   {
     "id": "devpost-cloud9-x-jetbrains-sky-s-the-limit-hackathon-2026",
     "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
     "link": "https://cloud9.devpost.com/",
@@ -2998,25 +3035,6 @@
     ],
     "prize": "$25,000",
     "org": "Cloud9"
-   },
-   {
-    "id": "devpost-global-perceive-drawing-challenge",
-    "title": "Global Perceive Drawing Challenge",
-    "link": "https://perceive-drawing-challenge.devpost.com/",
-    "source": "Devpost",
-    "start": "2026-11-23",
-    "end": "2026-12-26",
-    "format": "Online",
-    "place": "Online",
-    "highSchool": false,
-    "ai": false,
-    "themes": [
-     "Beginner Friendly",
-     "Design",
-     "Music/Art"
-    ],
-    "prize": "$50",
-    "org": "Perceive"
    },
    {
     "id": "devpost-global-open-source-competition-elite-coders-winter-of-code",
@@ -3095,6 +3113,25 @@
     "org": "COLORSTACKatFIU"
    },
    {
+    "id": "devpost-twilio-voice-ai-hackathon",
+    "title": "Twilio Voice AI Hackathon",
+    "link": "https://twilio.devpost.com/",
+    "source": "Devpost",
+    "start": "2026-12-01",
+    "end": "2027-01-25",
+    "format": "Online",
+    "place": "Online",
+    "highSchool": false,
+    "ai": true,
+    "themes": [
+     "Machine Learning/AI",
+     "Communication",
+     "Voice skills"
+    ],
+    "prize": "$30,000",
+    "org": "Twilio"
+   },
+   {
     "id": "devpost-dev-winter-of-creativity",
     "title": "Dev Winter of Creativity",
     "link": "https://devwoc.devpost.com/",
@@ -3112,25 +3149,6 @@
     ],
     "prize": "$0",
     "org": "Hackspire AI"
-   },
-   {
-    "id": "devpost-genomex-decoding-the-blueprint-of-life",
-    "title": "GenomeX: Decoding the Blueprint of Life",
-    "link": "https://genomex.devpost.com/",
-    "source": "Devpost",
-    "start": "2026-12-05",
-    "end": "2026-12-26",
-    "format": "Online",
-    "place": "Online",
-    "highSchool": false,
-    "ai": false,
-    "themes": [
-     "Beginner Friendly",
-     "Education",
-     "Health"
-    ],
-    "prize": "$0",
-    "org": "GlobalInnovationLeague"
    },
    {
     "id": "devpost-biodiscovery-exploring-the-science-of-life",
@@ -3152,25 +3170,6 @@
     "org": "GlobalInnovationLeague"
    },
    {
-    "id": "devpost-neuroquest-exploring-the-science-of-the-mind",
-    "title": "NeuroQuest - Exploring the Science of the Mind",
-    "link": "https://neuro-quest.devpost.com/",
-    "source": "Devpost",
-    "start": "2026-12-05",
-    "end": "2026-12-26",
-    "format": "Online",
-    "place": "Online",
-    "highSchool": false,
-    "ai": true,
-    "themes": [
-     "Beginner Friendly",
-     "Health",
-     "Machine Learning/AI"
-    ],
-    "prize": "$0",
-    "org": "GlobalInnovationLeague"
-   },
-   {
     "id": "devpost-ai-for-humanity",
     "title": "AI for Humanity",
     "link": "https://ai-for-humanity.devpost.com/",
@@ -3185,6 +3184,25 @@
      "Beginner Friendly",
      "Machine Learning/AI",
      "Social Good"
+    ],
+    "prize": "$0",
+    "org": "GlobalInnovationLeague"
+   },
+   {
+    "id": "devpost-neuroquest-exploring-the-science-of-the-mind",
+    "title": "NeuroQuest - Exploring the Science of the Mind",
+    "link": "https://neuro-quest.devpost.com/",
+    "source": "Devpost",
+    "start": "2026-12-05",
+    "end": "2026-12-30",
+    "format": "Online",
+    "place": "Online",
+    "highSchool": false,
+    "ai": true,
+    "themes": [
+     "Beginner Friendly",
+     "Health",
+     "Machine Learning/AI"
     ],
     "prize": "$0",
     "org": "GlobalInnovationLeague"
@@ -3226,61 +3244,23 @@
     "org": "Cal Poly San Luis Obispo"
    },
    {
-    "id": "devpost-future-materials",
-    "title": "Future Materials",
-    "link": "https://future-materials.devpost.com/",
+    "id": "devpost-hackthefashion-global-26",
+    "title": "HackTheFashion Global'26",
+    "link": "https://hackthefashion-global-26.devpost.com/",
     "source": "Devpost",
-    "start": "2026-12-10",
-    "end": "2026-12-26",
-    "format": "Online",
-    "place": "Online",
-    "highSchool": false,
-    "ai": false,
-    "themes": [
-     "Beginner Friendly",
-     "Design",
-     "Education"
-    ],
-    "prize": "$0",
-    "org": "GlobalInnovationLeague"
-   },
-   {
-    "id": "devpost-computational-science-challenge",
-    "title": "Computational Science Challenge",
-    "link": "https://computational-science.devpost.com/",
-    "source": "Devpost",
-    "start": "2026-12-10",
-    "end": "2026-12-26",
+    "start": "2026-12-08",
+    "end": "2027-01-21",
     "format": "Online",
     "place": "Online",
     "highSchool": false,
     "ai": true,
     "themes": [
+     "AR/VR",
      "Beginner Friendly",
-     "Education",
      "Machine Learning/AI"
     ],
-    "prize": "$0",
-    "org": "GlobalInnovationLeague"
-   },
-   {
-    "id": "devpost-smart-infrastructure",
-    "title": "Smart Infrastructure",
-    "link": "https://smart-infrastructure.devpost.com/",
-    "source": "Devpost",
-    "start": "2026-12-10",
-    "end": "2026-12-26",
-    "format": "Online",
-    "place": "Online",
-    "highSchool": false,
-    "ai": false,
-    "themes": [
-     "Beginner Friendly",
-     "IoT",
-     "Social Good"
-    ],
-    "prize": "$0",
-    "org": "GlobalInnovationLeague"
+    "prize": "$5,000",
+    "org": "AI SKILLS LAB KIET"
    },
    {
     "id": "devpost-ai-in-finance-investing-financial-decisions",
@@ -3414,25 +3394,6 @@
     "org": "GlobalInnovationLeague"
    },
    {
-    "id": "devpost-global-mathematical-modeling-innovation-challenge",
-    "title": "Global Mathematical Modeling & Innovation Challenge",
-    "link": "https://gil-math-modeling.devpost.com/",
-    "source": "Devpost",
-    "start": "2026-12-20",
-    "end": "2026-12-27",
-    "format": "Online",
-    "place": "Online",
-    "highSchool": false,
-    "ai": false,
-    "themes": [
-     "Beginner Friendly",
-     "Education",
-     "Low/No Code"
-    ],
-    "prize": "$0",
-    "org": "GlobalInnovationLeague"
-   },
-   {
     "id": "devpost-forgehacks-december-2026",
     "title": "ForgeHacks December 2026",
     "link": "https://forgehacks-december-2026.devpost.com/",
@@ -3450,6 +3411,25 @@
     ],
     "prize": "$33,001",
     "org": "ForgeHacks"
+   },
+   {
+    "id": "devpost-global-mathematical-modeling-innovation-challenge",
+    "title": "Global Mathematical Modeling & Innovation Challenge",
+    "link": "https://gil-math-modeling.devpost.com/",
+    "source": "Devpost",
+    "start": "2026-12-20",
+    "end": "2026-12-27",
+    "format": "Online",
+    "place": "Online",
+    "highSchool": false,
+    "ai": false,
+    "themes": [
+     "Beginner Friendly",
+     "Education",
+     "Low/No Code"
+    ],
+    "prize": "$0",
+    "org": "GlobalInnovationLeague"
    },
    {
     "id": "devpost-cracklehacks",
@@ -3509,6 +3489,25 @@
     "org": "Checkpoint"
    },
    {
+    "id": "devpost-learn-ar-with-specs",
+    "title": "Learn AR with SPECS",
+    "link": "https://learn-specs.devpost.com/",
+    "source": "Devpost",
+    "start": "2026-12-22",
+    "end": "2027-01-25",
+    "format": "Online",
+    "place": "Online",
+    "highSchool": false,
+    "ai": true,
+    "themes": [
+     "AR/VR",
+     "Machine Learning/AI",
+     "Design"
+    ],
+    "prize": "$2,500",
+    "org": "Devpost"
+   },
+   {
     "id": "devpost-nus-fintech-summit-2027",
     "title": "NUS FinTech Summit 2027",
     "link": "https://nus-fintech-summit-2027.devpost.com/",
@@ -3555,7 +3554,7 @@
     "name": "Devpost",
     "ok": true,
     "found": 35,
-    "note": "api, 4 pages, 84 listed"
+    "note": "api, 4 pages, 80 listed"
    }
   ]
  }
