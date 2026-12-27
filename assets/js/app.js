@@ -892,7 +892,7 @@ function postedCell(o){
 }
 
 /* ---------- live feed ---------- */
-const LIVE = { updated:null, openings:[], review:[], closed:[], watchlist:[], health:{}, log:[], loaded:false, error:false };
+const LIVE = { updated:null, openings:[], review:[], closed:[], flagged:{ items:[], firms:[] }, watchlist:[], health:{}, log:[], loaded:false, error:false };
 if(!S.opMeta) S.opMeta = {};
 if(!S.reviewDecisions) S.reviewDecisions = {};
 if(!S.firmNotes) S.firmNotes = {};
@@ -921,7 +921,7 @@ async function loadLive(silent){
     const hadData = LIVE.loaded && LIVE.updated;
     let wl = d.watchlist || [];
     if(!wl.length){ try{ const w = await (await fetch('data/watchlist.json?t=' + Date.now(), { cache:'no-store' })).json(); wl = w.companies || []; }catch(e){} }
-    Object.assign(LIVE, { updated:d.updated || null, openings:d.openings || [], review:d.review || [], closed:d.closed || [], watchlist:wl, health:d.health || {}, log:d.log || [], loaded:true, error:false });
+    Object.assign(LIVE, { updated:d.updated || null, openings:d.openings || [], review:d.review || [], closed:d.closed || [], flagged:{ items:(d.flagged || {}).items || [], firms:(d.flagged || {}).firms || [] }, watchlist:wl, health:d.health || {}, log:d.log || [], loaded:true, error:false });
     const fresh = LIVE.openings.filter(o => !before.has(o.id)).length;
     if(hadData && fresh && !silent) toast(fresh + ' new opening' + (fresh > 1 ? 's' : '') + ' found');
   }catch(e){ LIVE.error = true; LIVE.loaded = true; }
@@ -935,6 +935,19 @@ function liveLine(){
   return `<span class="live"><i></i>Live · refreshes automatically · last check ${esc(relTime(LIVE.updated).toLowerCase())} · ${LIVE.watchlist.length} firms watched</span>`;
 }
 
+/* Flagged: near-misses the scanner kept out of the tracker, plus firms it doesn't track that run school work experience */
+function drawFlagged(b){
+  const F = LIVE.flagged, q = (opF.q || '').toLowerCase();
+  const items = F.items.slice().sort((x, y) => (y.detected || '') < (x.detected || '') ? -1 : 1);
+  const firms = F.firms.filter(f => !q || f.company.toLowerCase().includes(q));
+  b.innerHTML = `<p class="faint" style="font-size:13px;margin:0 0 14px;max-width:68ch">These didn’t meet the tracker’s rules (UK location, usual programme wording), but look aimed at school students. Check each one yourself. New flags are also emailed with your alerts.</p>
+  <h3 style="margin:0 0 8px">Near-miss openings <span class="faint">${items.length}</span></h3>
+  ${items.length ? `<div class="tracker">${items.map(f => `<div class="tr-row" style="grid-template-columns:1fr auto;cursor:default;padding:10px 20px"><div class="cell-main"><div class="ttl"><b>${esc(f.role)}</b>${isNew24(f) ? '<span class="badge-new">NEW</span>' : ''}</div><small>${esc(f.company)} · ${esc(f.reason)}</small></div>${f.link ? `<a class="btn sm" href="${esc(f.link)}" target="_blank" rel="noopener">Open ↗</a>` : ''}</div>`).join('')}</div>`
+    : emptyBox('Nothing flagged', 'When the scanner sees something for school students that doesn’t fit its rules, it will appear here.')}
+  <h3 style="margin:26px 0 8px">Firms running school work experience that you don’t track <span class="faint">${firms.length}</span></h3>
+  <p class="faint" style="font-size:12.5px;margin:0 0 10px">The scanner checks these firms’ own job boards automatically; any with UK openings are added to the tracker with a “New firm” badge.</p>
+  ${firms.length ? `<div class="chips-wrap" style="display:flex;flex-wrap:wrap;gap:6px">${firms.map(f => `<a class="chip soft" href="${esc(f.link)}" target="_blank" rel="noopener" title="${esc(f.why)}">${esc(f.company)}</a>`).join('')}</div>` : emptyBox('None yet', 'Filled in after the next scan.')}`;
+}
 function drawReview(b){
   const list = pendingReview();
   b.innerHTML = `<div class="info" style="margin-bottom:16px">The scanner also checks firms that aren’t on your watchlist. When it finds an opening at one of them, it lands here. <b>Accept</b> adds the firm to your watchlist and its openings to the tracker; <b>Decline</b> hides it.</div>`
@@ -965,7 +978,7 @@ function viewOpenings(v){
     actions:`<button class="btn" id="opRefresh">↻ Refresh</button><button class="btn primary" id="opAdd">${I(IC.plus,14)} Add opening</button>`
   }) + `<div style="margin:-8px 0 18px">${liveLine()}</div>
   <div class="subtabs" role="tablist">
-    ${TRACKS.map(t => [t[0], t[1], inTrack(t[0]).length]).concat([['saved','Starred', all.filter(o => o.saved).length], ['apps','My applications', all.filter(o => o.status).length], ['companies','Watchlist', new Set(LIVE.watchlist.map(w => w.company)).size]])
+    ${TRACKS.map(t => [t[0], t[1], inTrack(t[0]).length]).concat([['saved','Starred', all.filter(o => o.saved).length], ['apps','My applications', all.filter(o => o.status).length], ['flagged','Flagged', LIVE.flagged.items.length], ['companies','Watchlist', new Set(LIVE.watchlist.map(w => w.company)).size]])
       .map(t => `<button role="tab" data-t="${t[0]}" aria-selected="${opF.tab === t[0]}">${t[1]} <span class="n">${t[2]}</span></button>`).join('')}
   </div>
   <div class="filterbar" id="opFilters">
@@ -1029,11 +1042,12 @@ const GHOSTS = [
 
 function drawOpenings(){
   const b = $('#opBody'), strip = $('#opStrip');
-  const listTab = !['companies','review','apps'].includes(opF.tab);
+  const listTab = !['companies','review','apps','flagged'].includes(opF.tab);
   $('#opFilters').classList.toggle('hidden', !listTab && opF.tab !== 'apps');
   strip.innerHTML = '';
   if(opF.tab === 'companies') return drawCompanies(b);
   if(opF.tab === 'apps') return drawBoard(b);
+  if(opF.tab === 'flagged') return drawFlagged(b);
   const list = opFiltered();
   const ghost = !OPS().length && !LIVE.updated;
   // filtering by a region: say how many openings don't state where they are, and let them be included
