@@ -226,6 +226,14 @@ DATA.y11 = [
 ]},
 
 { month:"March – April 2027", items:[
+  {t:"Minds Underground Philosophy Essay Competition", s:"phil", yr:"Year 12 worldwide; Years 10–11 welcome", elig:"now", tag:"NEW",
+   when:"Deadline 3 April 2027, 11pm UK time · £10 entry, paid when you submit", link:"https://www.mindsunderground.com/philosophy-competition",
+   note:"Run by Minds Underground, a private tutoring company. One of three questions (2027: happiness, identity, truth), 1,000–1,500 words excluding bibliography, one PDF with Harvard referencing. Judged by Oxbridge-educated philosophy specialists; winners published as model essays. Open to you in Year 11.",
+   reading:{
+     m:"Nagel, <i>“What Is It Like to Be a Bat?”</i> + Dennett ↔ Chalmers|Nagel sets the problem in 15 pages; Dennett and Chalmers are the two standard answers. All three are covered in every introduction to philosophy of mind.",
+     n:"Frank Jackson, <i>“Epiphenomenal Qualia”</i> (1982)|The 'Mary's Room' paper: a scientist who knows every physical fact about colour but has only seen black and white — does she learn something new on leaving the room? <b>Jackson later publicly abandoned his own argument.</b>",
+     c:"Patricia Churchland, <i>Touching a Nerve</i>|The hard-nosed neurophilosophical reply: the 'hard problem' is not a discovery but a failure of imagination, and questions that looked irreducibly mysterious have repeatedly dissolved once the neuroscience arrived.",
+     link:"The paper is short and free online. The real prize is the recantation: being able to say 'Jackson made the strongest anti-physicalist argument in the literature and then changed his mind — here is why I think he was right the first time' shows you can track a philosopher's reasoning across decades. Almost nobody at school level knows he recanted."}},
   {t:"Cambridge Economics & Finance Challenge (CEFC)", s:"econ", yr:"Grades 9–12 (Years 10–13)", elig:"check", tag:"NEW", tbc:true,
    when:"Registration closes 26 March 2027 · online qualifier 8–10 April 2027 · Global Round in Cambridge, October 2027", link:"https://www.cefccomp.org/",
    note:"Badged as organised by CUFIS × CamSIF, a Cambridge student finance society, but registration runs through third-party forms and the contact is a SEED (seedasdan.org) address. 50 multiple-choice questions in 90 minutes. Fee and prizes aren't stated: check before entering, and don't pay for the in-person Global Round unless you're sure it's worth it. <em>Low priority.</em>"},
@@ -572,14 +580,6 @@ DATA.y1213 = [
      c:"Robert Nozick, <i>Anarchy, State, and Utopia</i>|Famous, and still the sharpest objection to both: the Wilt Chamberlain argument, showing that <i>any</i> preferred pattern of justice gets destroyed the moment people freely use what is theirs.",
      link:"Everyone answers a justice question with Rawls, and the sharp ones add Nozick. Young attacks the shared assumption <i>underneath</i> both of them — that justice is fundamentally about distribution. That's a third position, and it's the one that gets read twice."}},
 
-  {t:"Minds Underground Philosophy Essay Competition", s:"phil", yr:"Y12", elig:"now", tag:"NEW", tbc:true,
-   when:"2026 deadline ~3 April", link:"https://www.mindsunderground.com/philosophy-competition",
-   note:"Set questions leaning towards philosophy of mind.",
-   reading:{
-     m:"Nagel, <i>“What Is It Like to Be a Bat?”</i> + Dennett ↔ Chalmers|Nagel sets the problem in 15 pages; Dennett and Chalmers are the two standard answers. All three are covered in every introduction to philosophy of mind.",
-     n:"Frank Jackson, <i>“Epiphenomenal Qualia”</i> (1982)|The 'Mary's Room' paper: a scientist who knows every physical fact about colour but has only seen black and white — does she learn something new on leaving the room? <b>Jackson later publicly abandoned his own argument.</b>",
-     c:"Patricia Churchland, <i>Touching a Nerve</i>|The hard-nosed neurophilosophical reply: the 'hard problem' is not a discovery but a failure of imagination, and questions that looked irreducibly mysterious have repeatedly dissolved once the neuroscience arrived.",
-     link:"The paper is short and free online. The real prize is the recantation: being able to say 'Jackson made the strongest anti-physicalist argument in the literature and then changed his mind — here is why I think he was right the first time' shows you can track a philosopher's reasoning across decades. Almost nobody at school level knows he recanted."}},
 
   {t:"UCL Masterclasses", s:"multi", yr:"Y12", elig:"now", tbc:true,
    when:"2026 window ran February – April", link:"https://www.ucl.ac.uk/widening-participation/learners/year-12-and-13/information-advice-and-guidance/masterclasses",
