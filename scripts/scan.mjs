@@ -24,6 +24,10 @@ const read = async (f, d) => { try{ return JSON.parse(await readFile(f, 'utf8'))
 export const idOf = (co, title, link) => (co + '|' + title + '|' + (link || '')).toLowerCase().replace(/[^a-z0-9|]+/g, '-').slice(0, 180);
 const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const LOG = [];
+/* near-misses: openings that fail the tracker's rules (location, wording) but look aimed at school students → 'Flagged' tab */
+const FLAGGED = [];
+export const SCHOOLISH = /work[- ]experience|work shadow|year 1[0-3]\b|years? 1[0-3]\b|sixth[- ]form|school (students?|leavers?|pupils)|secondary school|gcse|a[- ]levels?|aged? 1[3-8]\b|1[3-6] ?[-–to]+ ?1[5-8]|students aged|pre-?university|taster|insight (day|week)/i;
+function flag(co, role, link, reason, location){ if(FLAGGED.length < 400) FLAGGED.push({ company:co.company, sector:co.sector || 'Other', role, link:link || '', reason, location:location || '' }); }
 function log(e){ LOG.push(e); console.log((e.ok ? '✓ ' : '✗ ') + [e.company, e.type, e.found != null ? e.found + ' found' : '', e.error || '', e.target || ''].filter(Boolean).join(' · ')); }
 
 /* ---------------------------------------------------------------- robots.txt */
@@ -862,8 +866,8 @@ async function toOpenings(rows, co, src){
   const out = []; let details = 0;
   for(const j of rows || []){
     const ct = cleanTitle(j.role); const role = ct.title; if(ct.opens && !j.opens && ct.opens !== 'soon') j.opens = ct.opens; if(ct.opens && (!j.live || j.live === 'check')) j.live = 'soon'; if(!role || HUB_ROLE.test(role) || JUNK_TITLE.test(role)) continue;
-    if(!src.all && !isEarly(role)) continue;
-    if(EXCLUDE.test(role) && !j.progPage) continue;                                       // senior roles, even on boards marked early-careers
+    if(!src.all && !isEarly(role)){ if(SCHOOLISH.test(role) && !EXCLUDE.test(role)) flag(j._co || co, role, j.link, 'Didn’t match the usual programme wording', j.location); continue; }
+    if(EXCLUDE.test(role) && !j.progPage){ if(SCHOOLISH.test(role)) flag(j._co || co, role, j.link, 'Wording looked senior', j.location); continue; }   // senior roles, even on boards marked early-careers
     let location = j.location || src.location || '', text = j.text || '';
     const tc = role.match(/\b(London|Leeds|Manchester|Birmingham|Edinburgh|Glasgow|Bristol|Belfast|Cardiff|Newcastle|Nottingham|Sheffield|Liverpool|Reading|Cambridge|Oxford|Bournemouth|Northampton|Knutsford|Chester|Milton Keynes|Canary Wharf)\b/i);
     if(tc && (!j.location || !new RegExp(tc[1], 'i').test(j.location))) location = (tc[1] === 'Canary Wharf' ? 'Canary Wharf, London' : tc[1]) + ', United Kingdom';
@@ -880,7 +884,7 @@ async function toOpenings(rows, co, src){
     }
     if(!region && /\d+ locations/i.test(location) && /london|\buk\b|united kingdom/i.test(role + ' ' + text.slice(0, 600))) region = 'London';
     if(!region && src.online) region = 'Online';
-    if(!region) continue;
+    if(!region){ if(SCHOOLISH.test(role + ' ' + text.slice(0, 800))) flag(j._co || co, role, j.link, location ? 'Location outside the UK or unclear: ' + location.slice(0, 60) : 'No location given', location); continue; }
     const programme = j.programme || src.programme || programmeOf(role);
     const ageGroup = src.age || j.ageGroup || ageOf(role) || ageOf(text.slice(0, 1500)) || src.ageDefault || '';
     const firm = j._co || co;
@@ -915,13 +919,14 @@ async function uptreeSources(watch, cache){
     let links = [];
     try{ const b = await getBrowser(); if(b){ const pg = await openPage(b, UPTREE); try{ links = await grabLinks(pg.page); }finally{ await pg.page.close().catch(() => {}); } } }catch(e){}
     if(!links.length){ try{ links = (await htmlLinks(UPTREE)).links; }catch(e){} }
-    const slugs = {};
+    const slugs = {}, others = {};
     for(const l of links){
       const m = String(l.h || '').match(/uptree\.co\/companies\/([a-z0-9-]+)\/?$/i); if(!m || m[1] === 'uptree') continue;
       const firm = watch.find(w => nameMatch(w.company, l.t) || nameMatch(w.company, m[1].replace(/-/g, ' ')));
       if(firm) slugs[firm.company] = m[1].toLowerCase();
+      else { const n = cleanName(l.t) || deslugName(m[1]); if(n) others[n] = m[1].toLowerCase(); }   // names only: their own job boards are checked by discovery
     }
-    if(links.length) cache.__uptree = { at:new Date().toISOString(), slugs };
+    if(links.length) cache.__uptree = { at:new Date().toISOString(), slugs, others };
     log({ company:'Uptree directory', type:'uptree', target:UPTREE, ok:links.length > 0, found:Object.keys(slugs).length, error:links.length ? '' : 'directory unreadable' });
   }
   const slugs = { ...UPTREE_KNOWN, ...((cache.__uptree || {}).slugs || {}) };
@@ -1033,6 +1038,7 @@ async function main(){
       log({ company:'(discovery)', type:'discover', target:s.url, ok:true, found:r.names.length + r.ats.length });
     }catch(e){ log({ company:'(discovery)', type:'discover', target:s.url, ok:false, error:e.message, robots:!!e.robots }); }
   }
+  for(const [n, slug] of Object.entries((cache.__uptree || {}).others || {})) if(!known.has(norm(n)) && !cands.has(norm(n))) cands.set(norm(n), { company:n, from:UPTREE + slug + '/' });
   for(const b of pageBoards.values()) if(!knownBoards.has(boardKey(b)) && !knownBoards.has(b.type + ':' + b.board)) cands.set('board:' + boardKey(b), { board:b });
   if(browser){ await browser.close().catch(() => {}); browser = null; }
   const newFirms = [];
@@ -1149,10 +1155,24 @@ async function main(){
   const fresh = openings.filter(o => forMe(o) && !alerted.has(o.id));
   fresh.forEach(o => alerted.add(o.id));
   cache.__alerted = [...alerted].filter(id => openings.some(o => o.id === id) || (prev.openings || []).some(o => o.id === id)).slice(-3000);
-  const alertMd = firstAlertRun || !fresh.length ? '' :
-    `${fresh.length} new opening${fresh.length > 1 ? 's' : ''} for school students:\n\n` +
-    fresh.map(o => `- **${o.company}** – ${o.role} (${o.programme}, ages ${o.ageGroup}, ${o.region || o.location})${o.deadline ? ' · closes ' + o.deadline : ''}\n  ${o.link}`).join('\n') +
-    `\n\nAll openings: https://aarivfinance.github.io/Supercurricular-Tracker-V2/#openings\n`;
+  // flagged near-misses: one row per firm + role, skip anything that made it into the tracker anyway
+  const inTracker = new Set(openings.map(o => o.company + '|' + o.role.toLowerCase()));
+  const prevFlag = Object.fromEntries(((prev.flagged || {}).items || []).map(f => [f.id, f.detected]));
+  const flagItems = FLAGGED.filter((f, i, a) => !inTracker.has(f.company + '|' + f.role.toLowerCase()) && a.findIndex(x => x.company === f.company && x.role === f.role) === i)
+    .map(f => { const id = 'f:' + idOf(f.company, f.role, f.link); return { id, ...f, detected:prevFlag[id] || NOW_ISO }; });
+  const flaggedSeen = new Set(cache.__flagAlerted || []);
+  const freshFlags = firstAlertRun || !Array.isArray(cache.__flagAlerted) ? [] : flagItems.filter(f => !flaggedSeen.has(f.id));
+  flagItems.forEach(f => flaggedSeen.add(f.id));
+  cache.__flagAlerted = [...flaggedSeen].slice(-3000);
+  const onTracker = new Set([...watch, ...extraFirms, ...newFirms].map(c => norm(c.company)));
+  const flagFirms = Object.entries((cache.__uptree || {}).others || {}).filter(([n]) => !onTracker.has(norm(n)))
+    .map(([n, slug]) => ({ company:n, sector:sectorGuess(n), link:UPTREE + slug + '/', why:'Runs school work experience (listed on Uptree)' })).sort((a, b) => a.company.localeCompare(b.company));
+  const alertMd = firstAlertRun || (!fresh.length && !freshFlags.length) ? '' :
+    (fresh.length ? `${fresh.length} new opening${fresh.length > 1 ? 's' : ''} for school students:\n\n` +
+    fresh.map(o => `- **${o.company}** – ${o.role} (${o.programme}, ages ${o.ageGroup}, ${o.region || o.location})${o.deadline ? ' · closes ' + o.deadline : ''}\n  ${o.link}`).join('\n') + '\n\n' : '') +
+    (freshFlags.length ? `${freshFlags.length} flagged (didn't meet the tracker's rules, but worth a look):\n\n` +
+    freshFlags.map(f => `- **${f.company}** – ${f.role} (${f.reason})\n  ${f.link}`).join('\n') + '\n\n' : '') +
+    `All openings: https://aarivfinance.github.io/Supercurricular-Tracker-V2/#openings\n`;
   await writeFile('data/alert.md', alertMd);
   if(alertMd) console.log(`  alert: ${fresh.length} new school-age openings`);
 
@@ -1160,7 +1180,7 @@ async function main(){
     updated:NOW_ISO,
     watchlist:[...watch.map(c => ({ company:c.company, sector:c.sector, sub:c.sub, addedByClaude:!!c.addedByClaude })), ...extraFirms.map(c => ({ company:c.company, sector:c.sector, sub:c.sub || 'Found automatically', auto:true }))],
     took:Math.round(minutesIn() * 10) / 10,
-    health, openings, review:reviewList, closed, log:LOG,
+    health, openings, review:reviewList, closed, flagged:{ items:flagItems, firms:flagFirms }, log:LOG,
     audit:{ specific:openings.filter(o => o.exact).length, general:openings.filter(o => !o.exact).map(o => ({ company:o.company, role:o.role, link:o.link })) },
   };
   await writeFile('data/openings.json', JSON.stringify(out, null, 1));
