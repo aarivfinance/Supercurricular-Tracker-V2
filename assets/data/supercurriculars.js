@@ -129,7 +129,7 @@ DATA.y11 = [
 { month:"October – November 2026", items:[
 
   {t:"Oxford Centre for Advanced Research (OCAR) Global Essay Prize", s:"multi", yr:"Ages 14–18 on 31 Jan 2027", elig:"now", tag:"NEW",
-   when:"Free registration by 20 Dec 2026 (£5 after); essays due 3 Jan 2027", link:"https://oxford-research.uk.com/essay-competition",
+   when:"Essays due 3 January 2027 (no late entries) · registering after 3 January costs £5 · shortlist 10 January, awards 17 January 2027", link:"https://oxford-research.uk.com/essay-competition",
    note:"Six prompts set by Oxford and Cambridge researchers, several right on PPE: decision-making under uncertainty, digital technology and democracy, present versus future welfare, and whether technology can be neutral. 1,500 words, MLA citations, and you need a teacher as referee. Free to enter, and every entrant gets a certificate. Note that OCAR is a private company, not part of the University of Oxford, and most prizes are tuition credit for its own paid programmes. A small cash prize comes with the top places. Early-bird deadline 15 Nov 2026 adds £100."},
 
   {t:"Lumiere Scholars Essay Award (Fall 2026 round)", s:"multi", yr:"Secondary school students, worldwide", elig:"now", tag:"NEW",
