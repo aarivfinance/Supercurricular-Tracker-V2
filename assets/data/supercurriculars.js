@@ -699,14 +699,6 @@ DATA.y1213 = [
      n:"Bernard Crick, <i>In Defence of Politics</i> — or Dasgupta's <i>Economics: A VSI</i> for an economics strand|Either gives you a position to test the sessions against.",
      link:"A week of talks produces notes; a week of talks you disagree with somewhere produces an opinion. Go in with one claim you're willing to defend, and use the tutors to attack it."}},
 
-  {t:"Caius Explore", s:"multi", yr:"Y12", elig:"now", tbc:true,
-   when:"No fixed month confirmed — check the page", link:"https://www.cai.cam.ac.uk/access-outreach/schemes-and-events/caius-explore",
-   note:"Gonville &amp; Caius access scheme.",
-   reading:{
-     m:"Match the subject strand.|As above.",
-     n:"Thomas Kuhn, <i>The Structure of Scientific Revolutions</i>|Famous, and that's fine — it still does real work here, because it hands you one question that lands in <i>any</i> discipline.",
-     link:"A good example of the principle: Kuhn is not remotely obscure, but 'does this field progress by accumulating evidence or by overturning it?' is a genuine question you can put to any tutor, in any strand, and get a real answer to. Usefulness beats rarity."}},
-
   {t:"Marshall Society Economics Essay Competition", s:"econ", yr:"Sixth form (not stated explicitly)", elig:"check", tbc:true,
    when:"Opens mid-summer", link:"https://www.marshallsociety.com/",
    note:"Run by Cambridge's undergraduate economics society — <em>questions reward technical depth more than most school competitions.</em>",
