@@ -159,6 +159,9 @@ DATA.y11 = [
 ]},
 
 { month:"January – February 2027", items:[
+  {t:"LSE Economics Challenge (LSESU Economics Society × SEED)", s:"econ", yr:"Grades 9–12 (Years 10–13)", elig:"now", tag:"NEW",
+   when:"Registration closes 27 December 2026 · online test 9 January 2027", link:"https://www.lsesuesec.org/",
+   note:"50 multiple-choice questions in 90 minutes (micro, macro and maths), online. Supported by the LSE Department of Economics but run with SEED, a commercial education company (contact address is seedasdan.org), and no fee is shown on the page, so check before paying anything. A multiple-choice test carries less weight on a personal statement than an essay prize."},
 
   {t:"FT / PSA American Politics Group A-Level Essay Competition", s:"pol", yr:"Ages 16–19 studying A-level Politics or a related subject (e.g. History)", elig:"check", tag:"NEW",
    when:"Deadline 1 February 2027 · submitted through your teacher", link:"https://ukpsaapg.co.uk/ft-apg-a-level-essay-competition/",
@@ -220,6 +223,9 @@ DATA.y11 = [
 ]},
 
 { month:"March – April 2027", items:[
+  {t:"Cambridge Economics & Finance Challenge (CEFC)", s:"econ", yr:"Grades 9–12 (Years 10–13)", elig:"check", tag:"NEW", tbc:true,
+   when:"Registration closes 26 March 2027 · online qualifier 8–10 April 2027 · Global Round in Cambridge, October 2027", link:"https://www.cefccomp.org/",
+   note:"Badged as organised by CUFIS × CamSIF, a Cambridge student finance society, but registration runs through third-party forms and the contact is a SEED (seedasdan.org) address. 50 multiple-choice questions in 90 minutes. Fee and prizes aren't stated: check before entering, and don't pay for the in-person Global Round unless you're sure it's worth it. <em>Low priority.</em>"},
 
   {t:"Orwell Youth Prize (The Orwell Foundation)", s:"pol", yr:"Years 7–13 at a UK school", elig:"now", tag:"NEW",
    when:"Feedback deadline 3 March 2027 · final deadline 28 April 2027", link:"https://www.orwellfoundation.com/the-orwell-youth-prize/about/introduction/",
@@ -341,6 +347,9 @@ DATA.y11 = [
 ]},
 
 { month:"Date not confirmed — verify before relying on these", items:[
+  {t:"LSE Economics Essay Competition (LSESU Economics Society × SEED)", s:"econ", yr:"Grades 9–12 (Years 10–13)", elig:"now", tag:"NEW", tbc:true,
+   when:"2026 round closed · 2027 dates not yet posted", link:"https://www.lsesuesec.org/",
+   note:"Free, individual, up to 1,500 words on one of five topics. Top High Distinction entrants are invited to an economics camp at St Catharine's, Cambridge. Run with SEED, a commercial education company. <em>Not the same as the LSESU Economics Society Essay Competition on lsesueconsoc.org</em>, which is for students who have just finished Year 12 or 13."},
 
   {t:"FSLA Essay Competition", s:"law", yr:"Age range not confirmed", elig:"check",
    when:"Not published", link:"https://fsla.org.uk/fsla-essay-competition-2026/",
@@ -425,6 +434,9 @@ DATA.y1213 = [
 ]},
 
 { month:"September – December 2027 (apply early)", items:[
+  {t:"IEO Essay Challenge (International Economics Olympiad)", s:"econ", yr:"Secondary students under 20 (individual or teams of up to 3)", elig:"now", tag:"NEW", tbc:true,
+   when:"2026/27 round closed 15 December 2026 · expect a new theme and a mid-December 2027 deadline", link:"https://ieo-official.org/essaychallenge",
+   note:"Run by the International Economics Olympiad (the body behind the British Economics Olympiad's international final). 250–400 word abstract plus a 1,500–2,000 word essay on a set theme: 2026/27 was climate economics (carbon markets, sustainable finance). Top 40 named winners, top 5 get special awards and present at an online seminar. No fee shown."},
 
   {t:"Social Mobility Foundation — Aspiring Professionals Programme", s:"multi", yr:"Y12 · income / first-gen / FSM / care-experienced", elig:"check", tag:"NEW",
    when:"Applications Sept – Dec · outcomes from January", link:"https://www.socialmobility.org.uk/student",
