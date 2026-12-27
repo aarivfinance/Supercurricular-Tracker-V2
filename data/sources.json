@@ -4049,6 +4049,19 @@
    "ageDefault": "16-18",
    "programme": "Insight / work experience",
    "track": "preuni"
+  },
+  {
+   "company": "Convex Insurance",
+   "type": "programme",
+   "url": "https://convexin.com/life-at-convex/careers/intern-programme/",
+   "title": "Intern Programme (London, 8 weeks: underwriting, data, actuarial)",
+   "age": "uni2"
+  },
+  {
+   "company": "Convex Insurance",
+   "type": "pinpoint",
+   "url": "https://convexin.pinpointhq.com/postings.json",
+   "label": "Pinpoint"
   }
  ]
 }
