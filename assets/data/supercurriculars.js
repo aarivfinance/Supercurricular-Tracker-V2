@@ -124,15 +124,6 @@ DATA.y11 = [
      c:"Jason Brennan, <i>Against Democracy</i>|Argues most voters are ignorant or irrational, and that democracy therefore has no strong claim to legitimacy. A serious philosopher defending a position almost every debater assumes is unarguable.",
      link:"Mill and Berlin give you the vocabulary of liberty. Hirschman gives you something better — a way to <b>diagnose your opponent's argument mid-round</b>. Naming the move out loud (“that's a futility argument, and here's why it fails”) is devastating in a debate and effectively unheard of at school level."}},
 
-  {t:"JLI Global Essay Prize — registration opens", s:"multi", yr:"Y11 / Y12", elig:"now", tbc:true,
-   when:"Registration opens autumn/winter · deadline 31 May 2027",
-   link:"https://www.johnlockeinstitute.com/essay-competition",
-   note:"Categories include Philosophy, Politics, Economics <em>and</em> Law — your single best PPE-spanning entry point, because you pick whichever category matches your strongest current interest.",
-   reading:{
-     m:"Jonathan Wolff, <i>An Introduction to Political Philosophy</i>|On Oxford PPE first-year reading lists. Teaches you to lay out both sides of a dispute cleanly — standard equipment, not an edge.",
-     n:"G.A. Cohen, <i>Why Not Socialism?</i>|Under 100 pages. An Oxford political philosopher arguing a position most readers start out hostile to, via a camping-trip thought experiment.",
-     c:"Robert Nozick, <i>Anarchy, State, and Utopia</i>|Famous, and still the best answer to Cohen: the Wilt Chamberlain argument, showing that any pattern of distribution you like will be destroyed by people freely choosing what to do with what is theirs.",
-     link:"JLI questions are deliberately provocative and reward <b>taking a clear side well</b>, not surveying opinions. Cohen is a masterclass in exactly that move, and he's short enough to read twice before you write."}},
 ]},
 
 { month:"October – November 2026", items:[
@@ -159,6 +150,15 @@ DATA.y11 = [
 ]},
 
 { month:"January – February 2027", items:[
+  {t:"JLI Global Essay Prize — registration (expected February)", s:"multi", yr:"Y11 / Y12", elig:"now", tbc:true,
+   when:"2027 dates not posted yet · last year registration ran 2 February – 31 March, submissions 1 April – 31 May (late registration to 30 April for $10)",
+   link:"https://www.johnlockeinstitute.com/essay-competition",
+   note:"Categories include Philosophy, Politics, Economics <em>and</em> Law — your single best PPE-spanning entry point, because you pick whichever category matches your strongest current interest.",
+   reading:{
+     m:"Jonathan Wolff, <i>An Introduction to Political Philosophy</i>|On Oxford PPE first-year reading lists. Teaches you to lay out both sides of a dispute cleanly — standard equipment, not an edge.",
+     n:"G.A. Cohen, <i>Why Not Socialism?</i>|Under 100 pages. An Oxford political philosopher arguing a position most readers start out hostile to, via a camping-trip thought experiment.",
+     c:"Robert Nozick, <i>Anarchy, State, and Utopia</i>|Famous, and still the best answer to Cohen: the Wilt Chamberlain argument, showing that any pattern of distribution you like will be destroyed by people freely choosing what to do with what is theirs.",
+     link:"JLI questions are deliberately provocative and reward <b>taking a clear side well</b>, not surveying opinions. Cohen is a masterclass in exactly that move, and he's short enough to read twice before you write."}},
   {t:"LSE Economics Challenge (LSESU Economics Society × SEED)", s:"econ", yr:"Grades 9–12 (Years 10–13)", elig:"now", tag:"NEW",
    when:"Registration closes 27 December 2026 · online test 9 January 2027", link:"https://www.lsesuesec.org/",
    note:"50 multiple-choice questions in 90 minutes (micro, macro and maths), online. Supported by the LSE Department of Economics but run with SEED, a commercial education company (contact address is seedasdan.org), and no fee is shown on the page, so check before paying anything. A multiple-choice test carries less weight on a personal statement than an essay prize."},
@@ -309,7 +309,7 @@ DATA.y11 = [
 
   {t:"JLI Global Essay Prize — deadline", s:"multi", yr:"Y11 / Y12", elig:"now",
    when:"Deadline 31 May", link:"https://www.johnlockeinstitute.com/essay-competition",
-   note:"Final submission. Registration is earlier in the year — see the autumn entry above.",
+   note:"Final submission (2026 deadline was 31 May; free to enter, late entries cost £25–£75). You must register first, expected February–March: see the January – February entry above. Under 15 on 31 May = Junior category, otherwise Senior; must be under 19.",
    reading:{
      m:"Your category's canon: Philosophy → Rawls↔Nozick · Politics → Mill↔Rousseau · Economics → Piketty↔Hayek · Law → Hart↔Dworkin|Four live disputes — and the four most predictable pairings in the entire applicant pool. You need them; they will not make you memorable.",
      n:"The rarer counterpart: Philosophy → G.A. Cohen · Politics → Albert Hirschman · Economics → Dani Rodrik or Diane Coyle · Law → Jeremy Waldron|Each attacks an assumption that the canonical pair quietly shares.",
