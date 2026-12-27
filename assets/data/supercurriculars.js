@@ -211,6 +211,9 @@ DATA.y11 = [
 ]},
 
 { month:"February 2027", items:[
+  {t:"British Philosophical Association — School Student Prizes", s:"phil", yr:"UK school students over 16 studying philosophy (via Philosophy or RS, or a philosophy society or club)", elig:"check", tag:"NEW",
+   when:"Deadline 10:00am, Friday 26 February 2027 · online prize-giving Wednesday 17 March 2027, 3:30pm", link:"https://bpa.ac.uk/bpa-prizes/school-student-prizes/bpa-school-student-prizes-2027/",
+   note:"Not an essay: a statement beginning 'Philosophy matters to me because…', <b>75 words in total</b> (the prompt plus up to 70 more). <b>A teacher must submit it</b> by email (subject 'BPF2027 submission'); one entry per student. £75 first prize, £50 second and third, plus honourable mentions. You must be over 16 by the deadline and count as studying philosophy: RS qualifies, and so do extra-curricular philosophy societies or clubs."},
 
   {t:"Gerald O'Connell Essay Competition in Economics (Fitzwilliam, Cambridge)", s:"econ", yr:"Y12, UK state school", elig:"later", tag:"NEW",
    when:"Deadline 6pm, Friday 27 February", link:"https://www.fitz.cam.ac.uk/fitzwilliam-college-essay-competitions-2026",
@@ -300,9 +303,6 @@ DATA.y11 = [
   {t:"Minds Underground Economics Essay Competition", s:"econ", yr:"Aimed at Y12, younger students welcome", elig:"now", tag:"NEW", tbc:true,
    when:"2027 questions released November–December 2026 · deadline expected 3 April 2027 (same as 2026)", link:"https://www.mindsunderground.com/economics-competition",
    note:"Free. One question from international, mathematical, behavioural or environmental economics. Sits alongside the Law, Politics and Philosophy versions already listed — all four share the same deadline."},
-  {t:"British Philosophical Association — School Student Prizes", s:"phil", yr:"UK school students over 16 who study philosophy (incl. via Religious Studies or a school philosophy club)", elig:"check", tag:"NEW", tbc:true,
-   when:"2026 round closed 12 noon, 2 March 2026 · expect early March 2027", link:"https://bpa.ac.uk/?p=30193",
-   note:"Not an essay: a statement of <b>no more than 75 words</b> beginning 'Philosophy matters to me because…'. <b>A teacher must submit it</b> — you can't enter yourself. £75 first prize, £50 second and third, plus honourable mentions. You'd need to be 16 by the deadline and count as studying philosophy (GCSE RS may qualify — ask your teacher)."},
 ]},
 
 { month:"May – June 2027", items:[
