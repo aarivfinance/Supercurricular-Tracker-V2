@@ -3878,6 +3878,24 @@
    "sector": "AI & Tech",
    "sub": "Fintech & payments",
    "addedByClaude": true
+  },
+  {
+   "company": "Vitesse",
+   "sector": "AI & Tech",
+   "sub": "Fintech & payments",
+   "addedByClaude": true,
+   "hints": [
+    {
+     "type": "ashby",
+     "board": "Vitesse"
+    }
+   ]
+  },
+  {
+   "company": "Convex Insurance",
+   "sector": "Investment (HF / AM / ER)",
+   "sub": "Asset managers & insurers",
+   "addedByClaude": true
   }
  ]
 }
